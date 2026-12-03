@@ -16,6 +16,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/marmalade-1116/">このあと作った、巨大柚子のマーマレード →</a></p>
 
+<p style="font-size:14px"><a href="/museum/banana-1004/">同じ日に焼いた、丸パンとバナナケーキ →</a></p>
+
 今日は一日中よくやった自分👏<br />
 ホームベーカリーがパンを捏ねてる間にイオンへ買い物にまで行ったしね💨<br />
 一次発酵が終わった後に間に合った🙌
