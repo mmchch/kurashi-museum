@@ -6,7 +6,9 @@ photo: /images/kokuto-0313.jpg
 alt: コンロの上の赤いストウブ鍋の手前、網の上で冷ましている山が2つの黒糖パン
 osusume: [夕ごはん]
 kodawari: [家にあるもので]
+tools: [tool-staub]
 spots:
+  - { card: tool-staub, x: 45, y: 18, popX: 3, popY: 40 }
   - { card: kokuto-bread, x: 60, y: 62, popX: 3, popY: 10 }
 ---
 

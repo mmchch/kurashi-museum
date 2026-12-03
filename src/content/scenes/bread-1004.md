@@ -9,7 +9,7 @@ extraPhotos:
   - { src: /images/bread-1004-dough.jpg, alt: 食パン型の中でふくらんだ、焼く前の2つの生地, caption: "焼く前" }
   - { src: /images/bread-1004-slices.jpg, alt: 赤いまな板の上に並んだ、スライスした食パン, caption: "スライスしたところ" }
 recipe: "#recipe"
-tools: [tool-home-bakery, tool-electric-slicer]
+tools: [tool-home-bakery, tool-electric-slicer, tool-staub]
 osusume: [朝ごはん]
 kodawari: [冷凍ストック]
 spots:
@@ -18,7 +18,7 @@ spots:
 
 食パンも無事焼き上がった〜👏電動スライサーを使う時は、いつも指を切らないように細心の注意を払ってる💨この食パンに米油をスプレーして、手作りの夏みかんマーマレードをのせて食べるのが至福の時✨初めて作ったマーマレードは塗るというよりのせるって感じの出来上がりで😅いいのいいの、美味しいから❗️
 
-<p style="font-size:14px"><a href="/museum/marmalade-1116/">このあと作った、巨大柚子のマーマレード →</a></p>
+<p style="font-size:14px"><a href="/museum/marmalade-1116/">このあと作った、巨大柚子のマーマレード →</a>　<a href="/museum/marmalade-1116/#recipe">マーマレードのレシピ →</a></p>
 
 <p style="font-size:14px"><a href="/museum/banana-1004/">同じ日に焼いた、丸パンとバナナケーキ →</a></p>
 
