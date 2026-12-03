@@ -42,6 +42,8 @@ spots:
 遠慮なく突き進むよ。<br />
 とことん、自分になるよ💨
 
+<p style="font-size:14px"><a href="/museum/breakfast-0902/">3日後の朝ごはん →</a></p>
+
 <aside class="tip" id="recipe" aria-label="毎朝の緑のスムージーの作り方">
   <p class="tip-head">毎朝の緑のスムージー</p>
   <p><b>材料</b>：豆乳／小松菜／人参／オーツ／青汁粉／MCTオイル／バナナ（量は書いていない）</p>
