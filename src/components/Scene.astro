@@ -24,7 +24,7 @@ const spots = await Promise.all(scene.data.spots.map(async (s: any, i: number) =
       {s.card.data.hitokoto.map((line: string) => <p>{line}</p>)}
       {s.card.data.hitokotoPhoto && (
         <div class="pop-photo">
-          <img src={s.card.data.hitokotoPhoto.src} alt={s.card.data.hitokotoPhoto.alt} loading="lazy" />
+          <a href={s.card.data.hitokotoPhoto.src} target="_blank" rel="noopener" aria-label={`${s.card.data.hitokotoPhoto.alt}（写真を大きく見る）`}><img src={s.card.data.hitokotoPhoto.src} alt={s.card.data.hitokotoPhoto.alt} loading="lazy" /></a>
           {s.card.data.hitokotoPhoto.caption && <span>{s.card.data.hitokotoPhoto.caption}</span>}
         </div>
       )}

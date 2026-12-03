@@ -54,6 +54,7 @@ a{color:var(--accent)} a:hover{color:var(--accent-dark)}
 .pop p{margin:0 0 8px;font-size:15px}
 .pop .pop-photo{display:flex;gap:12px;align-items:flex-end;margin-top:8px}
 .pop .pop-photo img{width:96px;height:116px;object-fit:cover;border-radius:3px}
+.pop .pop-photo a{display:block;cursor:zoom-in;line-height:0}
 .pop .pop-photo span{font-size:13px;color:var(--sub)}
 
 /* カード一覧 */
