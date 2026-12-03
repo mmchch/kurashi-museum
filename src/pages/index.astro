@@ -2,11 +2,23 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Tip from '../components/Tip.astro';
-import { ALBUM_TAGS, albumPhotos, museumItems, dateKey, dateLabel } from '../lib';
+import { albumPhotos, museumItems, dateKey, dateLabel } from '../lib';
+import { ROOMS, OTHER_ROOMS } from '../rooms';
 const items = await museumItems();
 const hero = items[items.length - 1] ? items.find((i) => i.href.includes('purple-vest-day')) ?? items[0] : null;
 const kotoba = (await getCollection('cards', (c) => c.data.kind === 'ことば')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
-const photos = (await albumPhotos()).slice(0, 8);
+const allPhotos = await albumPhotos();
+const allCards = [...(await getCollection('scenes')), ...(await getCollection('cards'))];
+// 小部屋ごとのお話の数と写真（写真の指定がなければ、そのタグのいちばん新しい写真）
+const rooms = ROOMS.map((r) => ({
+  ...r,
+  subs: r.subs.map((s) => ({
+    ...s,
+    count: allCards.filter((c) => c.data.tags.includes(s.tag)).length,
+    photo: s.photo ?? allPhotos.find((p) => p.tags.includes(s.tag))?.src,
+    href: s.href ?? `/album/${s.tag}/`,
+  })),
+}));
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
 const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセイ' && c.data.page)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
@@ -17,21 +29,45 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
       <p class="label">LIFE &amp; STORIES</p>
       <h1 class="hand" style="margin:0 0 24px;font-size:44px;line-height:1.5">私は私。</h1>
       <p style="margin:0 0 32px;max-width:30em">好きなモノはトコトン愛す。<br />自分が良いなら、満足できてればオッケー。<br />自分が主役の人生を生きるのみ。<br />この独特なワタシを私と共に楽しんでいくよ。</p>
-      {hero && <a class="btn" href={hero.href}>博物館に入る</a>}
+      <a class="btn" href="#museum">博物館に入る</a>
     </div>
   </section>
 
-  <section id="museum" class="wrap" style="padding-top:48px;padding-bottom:48px">
-    <h2 class="hand" style="margin:0 0 6px;font-size:28px">めぐみ博物館</h2>
-    <p style="margin:0 0 32px;font-size:14px;color:var(--sub)">写真の中を押すと、物語が読めます。</p>
-    <div class="grid">
-      {items.map((i) => (
-        <a class="card" href={i.href}>
-          <img src={i.photo} alt={i.alt} loading="lazy" />
-          <p class="card-title">{i.title}</p>
-          <p class="card-meta">{i.tags.join('・')}</p>
-        </a>
+  <section id="museum" class="wrap rooms-wrap">
+    <h2 class="hand" style="margin:0;font-size:30px">めぐみ博物館</h2>
+    <p style="margin:4px 0 24px;font-size:14px;color:var(--sub)">見たい部屋を押すと、中の小部屋が開きます。</p>
+    <div class="rooms" id="rooms">
+      {rooms.map((r) => (
+        <article class="room" id={`room-${r.id}`}>
+          <button class="door" type="button" aria-expanded="false" aria-controls={`in-${r.id}`}>
+            <span class="door-ph"><img src={r.photo} alt="" /></span>
+            <span class="door-cap">
+              <span><b>{r.name}</b><small>{r.subs.map((s) => s.name).join('・')}</small></span>
+              <span class="plus" aria-hidden="true">＋</span>
+            </span>
+          </button>
+          <div class="inside" id={`in-${r.id}`}>
+            <h3 class="hand">{r.name}の部屋</h3>
+            <p>小部屋を選んでね。</p>
+            <div class="subs">
+              {r.subs.map((s) => s.count > 0 ? (
+                <a class="sub" href={s.href}>{s.photo && <img src={s.photo} alt="" loading="lazy" />}<span><b>{s.name}</b><i>{s.count}のお話</i></span></a>
+              ) : (
+                <div class="sub soon"><div class="ph">そのうち</div><span><b>{s.name}</b><i>準備中</i></span></div>
+              ))}
+            </div>
+            <button class="room-close" type="button">閉じる</button>
+          </div>
+        </article>
       ))}
+    </div>
+    <div class="later">
+      <h2 class="hand" style="margin:0 0 4px;font-size:22px">ほかの部屋</h2>
+      <p style="margin:0 0 14px;font-size:14px;color:var(--sub)">点線の部屋は、これから増えていく予定のもの。</p>
+      <div class="later-chips">
+        {OTHER_ROOMS.map((o) => o.href ? <a href={o.href}>{o.name}</a> : <span>{o.name}<em>準備中</em></span>)}
+      </div>
+      <p style="margin:20px 0 0;font-size:14px"><a href="/album/">写真をぜんぶ見る（アルバム）→</a></p>
     </div>
   </section>
 
@@ -60,17 +96,6 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
       </div>
     )}
     <p style="margin:0;padding-bottom:72px;text-align:center"><a href="/kotoba/">ことば・エッセイをもっと読む →</a></p>
-  </section>
-
-  <section id="album" class="wrap" style="padding-top:88px;padding-bottom:48px">
-    <h2 class="hand" style="margin:0 0 24px;font-size:28px">アルバム</h2>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px">
-      {ALBUM_TAGS.map((t) => <a class="chip" href={`/album/${t}/`}>{t}</a>)}
-    </div>
-    <div class="album">
-      {photos.map((p) => <a href={p.href}><img src={p.src} alt={p.alt} loading="lazy" /></a>)}
-    </div>
-    <p style="margin-top:24px"><a href="/album/">アルバムをもっと見る →</a></p>
   </section>
 
   <section id="about" class="wrap" style="padding-top:64px;padding-bottom:64px;border-top:1px solid var(--line)">
@@ -103,4 +128,30 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
       </div>
     </div>
   </section>
+  <script is:inline>
+  {
+    const box = document.getElementById('rooms');
+    const rooms = [...box.querySelectorAll('.room')];
+    const order = rooms.slice();
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function toggle(el, open) {
+      rooms.forEach((r) => { const on = r === el && open; r.classList.toggle('open', on); r.querySelector('.door').setAttribute('aria-expanded', on); });
+      if (open) {
+        // 開いた部屋を先頭に。スマホでも目の前で開く
+        box.prepend(el);
+        requestAnimationFrame(() => el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }));
+        history.replaceState(null, '', '#' + el.id);
+      } else {
+        order.forEach((r) => box.appendChild(r));
+        history.replaceState(null, '', location.pathname);
+      }
+    }
+    rooms.forEach((r) => {
+      r.querySelector('.door').addEventListener('click', () => toggle(r, !r.classList.contains('open')));
+      r.querySelector('.room-close').addEventListener('click', () => { toggle(r, false); r.querySelector('.door').focus(); });
+    });
+    const start = location.hash && document.getElementById(location.hash.slice(1));
+    if (start && start.classList.contains('room')) toggle(start, true);
+  }
+  </script>
 </Base>
