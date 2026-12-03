@@ -15,7 +15,7 @@ spots:
 久々に踊り狂った2日間✨<br />
 ヨガのお陰でいっちょん疲れんやった✌️
 
-<p style="font-size:14px">いつもの rakugen のダンスイベントで。</p>
+<p style="font-size:14px">いつもの rakugen のダンスイベントで。<br /><a href="https://note.com/eigokobo/n/n07aa91c4929b" target="_blank" rel="noopener">赤い羽織りを買ったバリの話：noteの記事「言葉が通じなくても（バリの巻）」 →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
