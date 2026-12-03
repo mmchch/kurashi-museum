@@ -5,8 +5,10 @@ tags: [料理, 暮らし]
 series: [朝ごはん]
 photo: /images/breakfast-1112.jpg
 alt: "朝日が差し込む大きな窓辺の丸いテーブルに、トーストとマーマレード、ヨーグルト、キウイ、コーヒーの朝ごはん。窓の外に緑の森"
+tools: [tool-cherry-plate]
 osusume: [朝ごはん]
 spots:
+  - { card: tool-cherry-plate, x: 46, y: 79, popX: 3, popY: 30 }
   - { card: yuzu-marmalade-1112, x: 38, y: 66, popX: 3, popY: 20 }
   - { card: golden-kiwi, x: 36, y: 74, popX: 3, popY: 30 }
 ---
