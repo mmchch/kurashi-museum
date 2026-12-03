@@ -2,7 +2,7 @@
 title: "梅ジャムのマフィン"
 date: "2026-03-11"
 tags: [料理, 手作り, 庭]
-series: [マフィン]
+series: [マフィン, 梅仕事]
 photo: /images/muffin-0311.jpg
 alt: "丸い網の上に並んだ、梅ジャムが焼けてはみ出したマフィン"
 kodawari: [冷凍ストック]
