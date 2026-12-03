@@ -24,3 +24,6 @@ spots:
 これから、さらに全てがよくなる予感しかない💕
 
 <p style="font-size:14px"><a href="/museum/banana-0403/#recipe">バナナケーキのレシピ →</a></p>
+
+<p style="font-size:14px"><a href="https://note.com/eigokobo/n/nbb7b6fe113fe" target="_blank" rel="noopener">noteの記事「見た目が悲惨なバナナが簡単、美味しく健康的なバナナケーキに変身🕺🏻」 →</a></p>
+

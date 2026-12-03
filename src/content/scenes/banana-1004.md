@@ -28,3 +28,6 @@ spots:
 今夜はこの丸パンと、ハーブの具沢山野菜スープでも作って食べようかな〜
 
 <p style="font-size:14px"><a href="/museum/banana-0403/#recipe">バナナケーキのレシピ →</a>　<a href="/museum/bread-1004/#recipe">パンのレシピ →</a></p>
+
+<p style="font-size:14px"><a href="https://note.com/eigokobo/n/nbb7b6fe113fe" target="_blank" rel="noopener">noteの記事「見た目が悲惨なバナナが簡単、美味しく健康的なバナナケーキに変身🕺🏻」 →</a></p>
+
