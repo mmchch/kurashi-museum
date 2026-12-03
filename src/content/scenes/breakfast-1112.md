@@ -1,0 +1,25 @@
+---
+title: "朝日を浴びて木漏れ日を見ながら"
+date: "2026-11-12"
+tags: [料理, 暮らし]
+series: [朝ごはん]
+photo: /images/breakfast-1112.jpg
+alt: "朝日が差し込む大きな窓辺の丸いテーブルに、トーストとマーマレード、ヨーグルト、キウイ、コーヒーの朝ごはん。窓の外に緑の森"
+osusume: [朝ごはん]
+spots:
+  - { card: yuzu-marmalade-1112, x: 38, y: 66, popX: 3, popY: 20 }
+  - { card: golden-kiwi, x: 36, y: 74, popX: 3, popY: 30 }
+---
+
+朝ご飯✨冬は日の出が家から見えるし、朝食時には朝日を浴びて木漏れ日を見ながら、ゆっくり食事ができる幸せ✨<br />
+近くの鎮守の森からたくさんの鳥の声も聞こえる。<br />
+もうすぐなくなってしまいそうな手作り柚子マーマレードをコーヒーと共に満喫♪<br />
+小さめのゴールデンキウイを買ったので今日早速柔らかく感じたのを一個食べたけど、ナニコレ、硬くて食べれないんすけど😓確かにいっぱい入って安かったけどさ。残りに期待！もうちょっと待ってから食べようっと💨
+
+<p style="font-size:14px"><a href="/museum/living-1112/">同じ日の冬のリビング →</a><br /><a href="/museum/salmon-1112/">同じ日の夕ごはん（シャケのハラミのパスタ） →</a><br /><a href="/museum/marmalade-1116/">この後に作った、巨大柚子のマーマレード →</a></p>
+
+<aside class="tip" aria-label="English TIP">
+  <p class="tip-head">English TIP</p>
+  <p><b>sunlight filtering through the trees</b> ＝ 木漏れ日。</p>
+  <p class="tip-sub"><b>village shrine forest</b> ＝ 鎮守の森。<b>unripe</b> ＝ まだ熟していない（硬いキウイ）。</p>
+</aside>
