@@ -1,0 +1,25 @@
+---
+title: ちゃんちゃん焼きのリメイク
+date: "2026-01-12"
+tags: [料理]
+series: シャケ
+photo: /images/salmon-0112.jpg
+alt: 耐熱ガラス皿の中、ご飯の上にちゃんちゃん焼きととろけるチーズをのせて焼き、パセリをのせたドリア風。奥にスープ
+recipe: "/museum/salmon-0111/#recipe"
+osusume: [ラクしたいランチ]
+kodawari: [家にあるもので, 冷凍ストック]
+spots:
+  - { card: chanchan-doria, x: 50, y: 55, popX: 3, popY: 10 }
+---
+
+今日のランチは、昨日の夜の鮭のちゃんちゃん焼きリメイク✨ドリアっぽく、ご飯の上にちゃんちゃん焼き乗せて、とろけるチーズのせてトースターで焼いた。美味しいのは勿論だけど、耐熱皿の熱々で手を温めながら食べれるのはいいッ！今日は寒いしさ。<br />
+残り物があるとサッと食事が用意できていいな♪<br />
+冷凍してるおかずもまだ色々あるし、頑張っておかず作って冷凍してくれた過去の自分に感謝🙏❤️
+
+<p style="font-size:14px"><a href="/museum/salmon-0111/">前の日のちゃんちゃん焼き →</a></p>
+
+<aside class="tip" aria-label="English TIP">
+  <p class="tip-head">English TIP</p>
+  <p>シャケ・鮭は英語で <b>salmon</b>（サーモン）。l は読まないので「サモン」に近い発音。</p>
+  <p class="tip-sub"><b>leftovers</b> ＝ 残り物。例：I remade last night’s leftovers into a doria.</p>
+</aside>
