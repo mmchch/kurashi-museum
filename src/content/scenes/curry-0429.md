@@ -2,6 +2,7 @@
 title: 日本の懐かしのカレー
 date: "2026-04-29"
 tags: [料理]
+series: [カレー]
 photo: /images/curry-0429.jpg
 alt: 木のテーブルに、鶏もも肉と野菜のカレーライス、サラダ、小松菜と大根葉のスープが入った土鍋
 zairyo: [鶏肉]

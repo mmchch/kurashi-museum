@@ -2,7 +2,7 @@
 title: "冷凍しておいたトロトロのカレー"
 date: "2026-05-12"
 tags: [料理]
-series: [ランチ]
+series: [ランチ, カレー]
 photo: /images/curry-0512.jpg
 alt: "お皿に、雑穀ご飯とトロトロのカレー。奥に野菜のスープ"
 zairyo: [鶏肉]

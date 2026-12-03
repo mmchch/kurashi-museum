@@ -26,6 +26,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/dinner-0211/">このかぼちゃを冷凍した日（2月11日の夕ごはん） →</a></p>
 
+<p style="font-size:14px"><a href="/museum/stock-0226/">かぼちゃを平らに冷凍した話 →</a></p>
+
 <aside class="tip" id="recipe" aria-label="鶏もも肉の黒酢あんかけの作り方">
   <p class="tip-head">鶏もも肉の黒酢あんかけ</p>
   <p><b>材料</b>：鶏もも肉（片栗粉をまぶす）／好きな野菜<br />黒酢・めんつゆ</p>
