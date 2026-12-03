@@ -13,6 +13,8 @@ spots:
 
 やっと空気が澄んだ✨ずっと霞がかった日がしばらく続いたから少しだけ遠出🚗💨新緑まぶしく、野花が咲き乱れ、やっぱり好きだなこのエリア。晴れてるけど風がすごくて肌寒かったけど😅
 
+<p style="font-size:14px"><a href="/museum/tenpai-0409/">同じ日に登った天拝山 →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>fresh green leaves</b> ＝ 新緑。</p>
