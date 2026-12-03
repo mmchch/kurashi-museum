@@ -9,6 +9,7 @@ const scenes = defineCollection({
     title: z.string(),
     date: z.string(),                 // 2026-11-05 または 1995年ごろ など
     tags: z.array(z.string()).default([]),
+    series: z.string().optional(),     // シリーズ名（例：フォカッチャ）。同じシリーズの展示を下に並べる
     photo: z.string(),
     alt: z.string(),
     extraPhotos: z.array(z.object({
