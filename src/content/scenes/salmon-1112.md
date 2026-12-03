@@ -7,6 +7,8 @@ photo: /images/salmon-1112.jpg
 alt: 木のテーブルに、シャケのハラミとブロッコリーときのこのパスタと、トマトとレーズンのサラダ
 osusume: [夕ごはん]
 kodawari: [ラクして美味しく]
+kufu:
+  - "シャケは割引の時だけ買う💡"
 spots:
   - { card: harami-pasta, x: 55, y: 70, popX: 3, popY: 10 }
 ---

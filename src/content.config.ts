@@ -9,7 +9,10 @@ const scenes = defineCollection({
     title: z.string(),
     date: z.string(),                 // 2026-11-05 または 1995年ごろ など
     tags: z.array(z.string()).default([]),
-    series: z.string().optional(),     // シリーズ名（例：フォカッチャ）。同じシリーズの展示を下に並べる
+    series: z.union([z.string(), z.array(z.string())]).optional()
+      .transform((v) => (v === undefined ? [] : Array.isArray(v) ? v : [v])), // シリーズ名（いくつでも）。同じシリーズの展示を下に並べる
+    stock: z.array(z.string()).default([]),     // 保存食・作り置きのアイディア（本人の言葉のまま）
+    kufu: z.array(z.string()).default([]),      // 私の工夫・こだわり（本人の言葉のまま）
     // ごはん帖（料理の展示どうしをつなぐ）
     recipe: z.string().optional(),      // レシピの場所（例：#recipe、/museum/bread-1004/#recipe）
     tools: z.array(z.string()).default([]),     // こだわりの道具（kind: 道具 のカードのファイル名）

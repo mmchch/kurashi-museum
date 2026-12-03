@@ -12,6 +12,8 @@ recipe: "#recipe"
 tools: [tool-home-bakery, tool-electric-slicer, tool-staub]
 osusume: [朝ごはん]
 kodawari: [冷凍ストック]
+kufu:
+  - "この食パンに米油をスプレーして、手作りの夏みかんマーマレードをのせて食べるのが至福の時✨"
 spots:
   - { card: tonyu-bread, x: 50, y: 40, popX: 3, popY: 60 }
 ---

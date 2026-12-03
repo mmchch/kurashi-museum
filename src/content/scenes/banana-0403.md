@@ -9,6 +9,10 @@ recipe: "#recipe"
 tools: [tool-rice-cooker]
 osusume: [ラクしたいランチ]
 kodawari: [ラクして美味しく, 冷凍ストック]
+kufu:
+  - "炊飯器の釜で材料混ぜてスイッチ入れて炊飯するだけ。"
+stock:
+  - "切って冷凍保存。冷凍庫が美味しい物で溢れている💕"
 spots:
   - { card: banana-cake, x: 50, y: 50, popX: 3, popY: 10 }
 ---

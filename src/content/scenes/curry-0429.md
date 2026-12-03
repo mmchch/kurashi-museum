@@ -8,6 +8,10 @@ recipe: "#recipe"
 tools: [tool-staub]
 osusume: [夕ごはん]
 kodawari: [冷凍ストック]
+kufu:
+  - "ルーは使わず家に大量にあるカレー粉で💡"
+stock:
+  - "冷凍保存する分もなのでたくさん作った。"
 spots:
   - { card: natsukashi-curry, x: 62, y: 72, popX: 3, popY: 10 }
 ---

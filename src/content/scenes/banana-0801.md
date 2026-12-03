@@ -2,7 +2,7 @@
 title: オーツとレーズンのバナナケーキ
 date: "2026-08-01"
 tags: [料理, 手作り]
-series: バナナケーキ
+series: [バナナケーキ, ランチ]
 photo: /images/banana-0801.jpg
 alt: 庭の緑が見える窓辺のテーブルで、網の上のオーツとレーズン入りのバナナケーキと、枝付きのトマト
 recipe: "/museum/banana-0403/#recipe"

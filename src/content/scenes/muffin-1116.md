@@ -7,6 +7,8 @@ alt: 天板2枚の上に並んだ、平たくこんがり焼いたイングリ�
 extraPhotos:
   - { src: /images/muffin-1116-2.jpg, alt: 網の上に並べて冷ましている、イングリッシュマフィン風の丸パン, caption: "網で冷ましているところ" }
 osusume: [朝ごはん]
+kufu:
+  - "半分にスライスしてからトーストすればいいしね👍"
 spots:
   - { card: english-muffin, x: 50, y: 68, popX: 3, popY: 10 }
 ---

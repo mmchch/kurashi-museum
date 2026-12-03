@@ -8,6 +8,8 @@ alt: 網の上に、細長い型で焼いたレーズン入りのバナナケー
 recipe: "/museum/banana-0403/#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック]
+stock:
+  - "まとめて作って冷凍保存しておけば、あとはラクチンでまあまあヘルシーな食生活ができる。"
 spots:
   - { card: banana-cake, x: 40, y: 62, popX: 3, popY: 10 }
   - { card: marupan, x: 72, y: 38, popX: 3, popY: 60 }

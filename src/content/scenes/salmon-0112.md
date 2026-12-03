@@ -2,12 +2,14 @@
 title: ちゃんちゃん焼きのリメイク
 date: "2026-01-12"
 tags: [料理]
-series: シャケ
+series: [シャケ, ランチ]
 photo: /images/salmon-0112.jpg
 alt: 耐熱ガラス皿の中、ご飯の上にちゃんちゃん焼きととろけるチーズをのせて焼き、パセリをのせたドリア風。奥にスープ
 recipe: "/museum/salmon-0111/#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [家にあるもので, 冷凍ストック]
+stock:
+  - "残り物があるとサッと食事が用意できていいな♪"
 spots:
   - { card: chanchan-doria, x: 50, y: 55, popX: 3, popY: 10 }
 ---

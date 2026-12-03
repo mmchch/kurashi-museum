@@ -9,6 +9,8 @@ extraPhotos:
 recipe: "/museum/bread-1004/#recipe"
 tools: [tool-home-bakery]
 kodawari: [冷凍ストック]
+stock:
+  - "焼き立てをすぐに冷凍して、おけばフレッシュさが保てる💡食べる時は自然解凍でも美味しい。"
 spots:
   - { card: marupan, x: 70, y: 77, popX: 3, popY: 10 }
 ---

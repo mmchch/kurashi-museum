@@ -9,11 +9,17 @@ const osusume = uniq(meals.flatMap((s) => s.data.osusume));
 const kodawari = uniq(meals.flatMap((s) => s.data.kodawari));
 const tools = await getCollection('cards', (c) => c.data.kind === '道具');
 const recipes = meals.filter((s) => s.data.recipe && s.data.recipe.startsWith('#'));
+const series = uniq(meals.flatMap((s) => s.data.series));
 ---
 <Base title="ごはん帖">
   <main class="wrap" style="padding-top:48px;padding-bottom:88px">
     <h1 class="hand" style="margin:0 0 8px;font-size:32px">ごはん帖</h1>
-    <p style="color:var(--sub);margin:0 0 32px">ふだんのランチや夕ごはん、パンやおやつ。レシピ、こだわりの道具、こんな時におすすめ、こだわりポイントからたどれます。</p>
+    <p style="color:var(--sub);margin:0 0 24px">ふだんのランチや夕ごはん、パンやおやつ。レシピ、こだわりの道具、こんな時におすすめ、こだわりポイントからたどれます。</p>
+    <nav class="gohan-nav" aria-label="ごはん帖の中">
+      <a class="chip" href="/gohan/recipes/">レシピ集</a>
+      <a class="chip" href="/gohan/stock/">保存食のアイディア</a>
+      <a class="chip" href="/gohan/kufu/">私の工夫・こだわり</a>
+    </nav>
 
     <section style="margin-bottom:28px">
       <h2 class="hand" style="font-size:20px;margin:0 0 10px">こんな時におすすめ</h2>
@@ -26,6 +32,10 @@ const recipes = meals.filter((s) => s.data.recipe && s.data.recipe.startsWith('#
     <section style="margin-bottom:28px">
       <h2 class="hand" style="font-size:20px;margin:0 0 10px">こだわりの道具</h2>
       <div>{tools.map((t) => <a class="chip sm" href={`/stories/${t.id}/`}>{t.data.title}</a>)}</div>
+    </section>
+    <section style="margin-bottom:28px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">シリーズ</h2>
+      <div>{series.map((n) => { const first = meals.filter((s) => s.data.series.includes(n)).at(-1); return first && <a class="chip sm" href={`/museum/${first.id}/#series-${n}`}>{n}シリーズ</a>; })}</div>
     </section>
     <section style="margin-bottom:40px">
       <h2 class="hand" style="font-size:20px;margin:0 0 10px">レシピ</h2>
