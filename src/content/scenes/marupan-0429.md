@@ -4,6 +4,8 @@ date: "2026-04-29"
 tags: [料理, 手作り, パン]
 photo: /images/marupan-0429.jpg
 alt: 網の上に並んだ、粉を振ってクープを入れた丸パン。奥に銅の天板
+extraPhotos:
+  - { src: /images/marupan-0429-2.jpg, alt: 焼く前の丸パン。奥は銅の天板、手前は網目のオーブンシートを敷いた天板, caption: "２枚目：奥は銅の天板、手前は網目の型がつくオーブンシート" }
 recipe: "/museum/bread-1004/#recipe"
 tools: [tool-home-bakery]
 kodawari: [冷凍ストック]
