@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { dateKey, dateLabel, gohanHref } from '../../lib';
+const scenes = (await getCollection('scenes', (s) => s.data.kenko.length > 0)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
+---
+<Base title="からだのこと｜ごはん帖">
+  <main class="wrap narrow" style="padding-top:48px;padding-bottom:88px">
+    <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
+    <h1 class="hand" style="margin:0 0 8px;font-size:30px">からだのこと</h1>
+    <p style="color:var(--sub);margin:0 0 32px">私のからだで感じたこと、気をつけていること。それぞれの話からひろってきた、私の言葉のままの一言です。私の場合の話なので、参考程度にどうぞ。</p>
+    <ul class="kufu-list">
+      {scenes.flatMap((s) => s.data.kenko.map((t) => (
+        <li>
+          <a href={`/museum/${s.id}/`}><img src={s.data.photo} alt={s.data.alt} loading="lazy" /></a>
+          <div>
+            <p class="q">{t}</p>
+            <p class="m"><a href={`/museum/${s.id}/`}>{dateLabel(s.data.date)}「{s.data.title}」→</a>{s.data.kodawari.map((n) => <a class="chip sm" style="margin-left:8px" href={gohanHref('kodawari', n)}>{n}</a>)}</p>
+          </div>
+        </li>
+      )))}
+    </ul>
+  </main>
+</Base>

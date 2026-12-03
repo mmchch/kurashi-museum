@@ -13,6 +13,7 @@ const scenes = defineCollection({
       .transform((v) => (v === undefined ? [] : Array.isArray(v) ? v : [v])), // シリーズ名（いくつでも）。同じシリーズの展示を下に並べる
     stock: z.array(z.string()).default([]),     // 保存食・作り置きのアイディア（本人の言葉のまま）
     kufu: z.array(z.string()).default([]),      // 私の工夫・こだわり（本人の言葉のまま）
+    kenko: z.array(z.string()).default([]),     // からだのこと・健康のヒント（本人の言葉のまま）
     // ごはん帖（料理の展示どうしをつなぐ）
     recipe: z.string().optional(),      // レシピの場所（例：#recipe、/museum/bread-1004/#recipe）
     tools: z.array(z.string()).default([]),     // こだわりの道具（kind: 道具 のカードのファイル名）

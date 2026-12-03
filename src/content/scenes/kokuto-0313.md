@@ -2,6 +2,7 @@
 title: 黒糖と豆乳の全粒粉入りパン
 date: "2026-03-13"
 tags: [料理, 手作り, パン]
+series: [秤なし]
 photo: /images/kokuto-0313.jpg
 alt: コンロの上の赤いストウブ鍋の手前、網の上で冷ましている山が2つの黒糖パン
 osusume: [夕ごはん]
@@ -19,6 +20,8 @@ spots:
 <p style="font-size:14px"><a href="/museum/salmon-0313/">この黒糖パンで食べた夕食（鮭のソテーとハーブスープ） →</a></p>
 
 <p style="font-size:14px"><a href="/museum/bread-0219/">同じ秤なしのころに焼いた人参パン →</a></p>
+
+<p style="font-size:14px"><a href="/museum/tortilla-0313/">そばで焼いていたトルティーヤ →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>

@@ -2,6 +2,7 @@
 title: これは一口香ではないからね〜
 date: "2026-11-16"
 tags: [料理, 手作り, パン]
+series: [朝ごはん]
 photo: /images/muffin-1116-1.jpg
 alt: 天板2枚の上に並んだ、平たくこんがり焼いたイングリッシュマフィン風の丸パン
 extraPhotos:
