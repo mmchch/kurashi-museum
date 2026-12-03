@@ -18,6 +18,7 @@ const scenes = defineCollection({
     tools: z.array(z.string()).default([]),     // こだわりの道具（kind: 道具 のカードのファイル名）
     osusume: z.array(z.string()).default([]),   // こんな時におすすめ
     kodawari: z.array(z.string()).default([]),  // こだわりポイント
+    zairyo: z.array(z.string()).default([]),    // メインの材料（豚肉・鶏肉・魚・卵・野菜）
     photo: z.string(),
     alt: z.string(),
     extraPhotos: z.array(z.object({

@@ -5,6 +5,7 @@ tags: [料理, 庭]
 series: [ランチ]
 photo: /images/ramen-0909.jpg
 alt: "器に、サバ缶、ゆで卵、赤ピーマン、蒸したニンジンとカボチャ、塩もみズッキーニをのせた麺。奥に緑のスープ"
+zairyo: [魚, 卵]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [作り置き, ラクして美味しく]

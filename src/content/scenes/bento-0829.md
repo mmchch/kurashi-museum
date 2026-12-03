@@ -5,6 +5,7 @@ tags: [料理, パン]
 series: [ランチ]
 photo: /images/bento-0829.jpg
 alt: "白い容器に、ワックスペーパーで包んだエッグサラダのサンドイッチとミニトマト"
+zairyo: [卵]
 osusume: [お弁当]
 kodawari: [ラクして美味しく, 安く美味しく]
 kufu:

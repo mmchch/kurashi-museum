@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/oyster-1025.jpg
 alt: "白いお皿に、ニンジン・ピーマン・小松菜と豚こまのオイスター炒めとご飯。奥にわかめのスープ"
+zairyo: [豚肉]
 recipe: "#recipe"
 osusume: [エネルギーチャージ]
 kodawari: [家にあるもので, ラクして美味しく]

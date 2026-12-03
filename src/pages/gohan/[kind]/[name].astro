@@ -6,13 +6,13 @@ import { dateKey, GOHAN_KIND_LABEL } from '../../../lib';
 export async function getStaticPaths() {
   const scenes = await getCollection('scenes');
   const paths: any[] = [];
-  for (const kind of ['osusume', 'kodawari'] as const) {
+  for (const kind of ['osusume', 'kodawari', 'zairyo'] as const) {
     const names = [...new Set(scenes.flatMap((s) => s.data[kind]))];
     for (const name of names) paths.push({ params: { kind, name } });
   }
   return paths;
 }
-const { kind, name } = Astro.params as { kind: 'osusume' | 'kodawari'; name: string };
+const { kind, name } = Astro.params as { kind: 'osusume' | 'kodawari' | 'zairyo'; name: string };
 const items = (await getCollection('scenes', (s) => s.data[kind].includes(name))).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
 <Base title={`${name}｜ごはん帖`}>

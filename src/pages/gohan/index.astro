@@ -7,6 +7,8 @@ const meals = (await getCollection('scenes', (s) => s.data.tags.includes('料理
 const uniq = (xs: string[]) => [...new Set(xs)];
 const osusume = uniq(meals.flatMap((s) => s.data.osusume));
 const kodawari = uniq(meals.flatMap((s) => s.data.kodawari));
+const ZAIRYO_ORDER = ['豚肉', '鶏肉', '魚', '卵', '野菜'];
+const zairyo = uniq(meals.flatMap((s) => s.data.zairyo)).sort((a, b) => (ZAIRYO_ORDER.indexOf(a) + 99) % 99 - (ZAIRYO_ORDER.indexOf(b) + 99) % 99);
 const tools = await getCollection('cards', (c) => c.data.kind === '道具');
 const recipes = meals.filter((s) => s.data.recipe && s.data.recipe.startsWith('#'));
 const series = uniq(meals.flatMap((s) => s.data.series));
@@ -24,6 +26,10 @@ const series = uniq(meals.flatMap((s) => s.data.series));
     <section style="margin-bottom:28px">
       <h2 class="hand" style="font-size:20px;margin:0 0 10px">こんな時におすすめ</h2>
       <div>{osusume.map((n) => <a class="chip sm" href={gohanHref('osusume', n)}>{n}</a>)}</div>
+    </section>
+    <section style="margin-bottom:28px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">材料から探す</h2>
+      <div>{zairyo.map((n) => <a class="chip sm" href={gohanHref('zairyo', n)}>{n}</a>)}</div>
     </section>
     <section style="margin-bottom:28px">
       <h2 class="hand" style="font-size:20px;margin:0 0 10px">こだわりポイント</h2>

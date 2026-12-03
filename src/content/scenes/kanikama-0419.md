@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/kanikama-0419.jpg
 alt: "お皿に、カニカマ卵とじと雑穀ご飯。奥にもやしと薄揚げのスープと、小さい容器の豚肉の甘酢炒め"
+zairyo: [卵]
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック, ラクして美味しく]
 kufu:

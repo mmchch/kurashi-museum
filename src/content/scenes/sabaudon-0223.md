@@ -5,8 +5,9 @@ tags: [料理]
 series: [ランチ]
 photo: /images/sabaudon-0223.jpg
 alt: "土鍋に、サバ缶と野菜とうどんにネギをのせた、とろみのある煮込みうどん"
+zairyo: [魚]
 recipe: "#recipe"
-tools: [tool-staub]
+tools: [tool-donabe, tool-staub]
 osusume: [ラクしたいランチ]
 kodawari: [作り置き, ラクして美味しく]
 kufu:

@@ -18,6 +18,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/salmon-0313/">この黒糖パンで食べた夕食（鮭のソテーとハーブスープ） →</a></p>
 
+<p style="font-size:14px"><a href="/museum/bread-0219/">同じ秤なしのころに焼いた人参パン →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p>黒糖は英語で <b>kokuto</b> や <b>Okinawan brown sugar</b>。ふつうの <b>brown sugar</b> は、黒糖よりずっと色も味も軽い砂糖のこと。</p>

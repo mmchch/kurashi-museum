@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/tomatoegg-0303.jpg
 alt: "お皿に、フワフワ卵とほうれん草とトマトの中華炒めと雑穀ご飯。奥にスープ"
+zairyo: [卵]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [ラクして美味しく, 安く美味しく]

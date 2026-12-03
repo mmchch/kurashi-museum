@@ -12,7 +12,7 @@ const { Content } = await render(scene);
 const d = scene.data;
 // ごはん帖：道具のカード
 const toolCards = d.tools.length ? (await getCollection('cards', (c) => d.tools.includes(c.id))) : [];
-const hasGohan = !!d.recipe || d.tools.length > 0 || d.osusume.length > 0 || d.kodawari.length > 0 || d.stock.length > 0 || d.kufu.length > 0;
+const hasGohan = !!d.recipe || d.tools.length > 0 || d.osusume.length > 0 || d.kodawari.length > 0 || d.zairyo.length > 0 || d.stock.length > 0 || d.kufu.length > 0;
 // 同じシリーズの展示（古い順）。シリーズはいくつでも
 const allScenes = await getCollection('scenes');
 const seriesList = d.series.map((name) => ({
@@ -33,6 +33,7 @@ const seriesList = d.series.map((name) => ({
           {d.recipe && <p><span class="gohan-k">レシピ</span><a href={d.recipe}>レシピを見る →</a>　<a href="/gohan/recipes/" style="font-size:13px">レシピ集へ →</a></p>}
           {toolCards.length > 0 && <p><span class="gohan-k">こだわりの道具</span>{toolCards.map((t) => <a class="chip sm" href={`/stories/${t.id}/`}>{t.data.title}</a>)}</p>}
           {d.osusume.length > 0 && <p><span class="gohan-k">こんな時におすすめ</span>{d.osusume.map((n) => <a class="chip sm" href={gohanHref('osusume', n)}>{n}</a>)}</p>}
+          {d.zairyo.length > 0 && <p><span class="gohan-k">メインの材料</span>{d.zairyo.map((n) => <a class="chip sm" href={gohanHref('zairyo', n)}>{n}</a>)}</p>}
           {d.kodawari.length > 0 && <p><span class="gohan-k">こだわりポイント</span>{d.kodawari.map((n) => <a class="chip sm" href={gohanHref('kodawari', n)}>{n}</a>)}</p>}
           {d.kufu.length > 0 && <div class="gohan-lines"><span class="gohan-k">私の工夫・こだわり <a href="/gohan/kufu/">ぜんぶ見る →</a></span><ul>{d.kufu.map((t) => <li>{t}</li>)}</ul></div>}
           {d.stock.length > 0 && <div class="gohan-lines"><span class="gohan-k">保存食のアイディア <a href="/gohan/stock/">ぜんぶ見る →</a></span><ul>{d.stock.map((t) => <li>{t}</li>)}</ul></div>}

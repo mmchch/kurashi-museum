@@ -5,6 +5,8 @@ tags: [料理, 庭]
 series: [ランチ]
 photo: /images/kurozu-0226.jpg
 alt: "器に、鶏もも肉と野菜の黒酢あんかけご飯。奥に土鍋のかぼちゃのスープ"
+zairyo: [鶏肉]
+tools: [tool-donabe]
 recipe: "#recipe"
 osusume: [忙しい日のランチ]
 kodawari: [冷凍ストック, ラクして美味しく]
@@ -21,6 +23,8 @@ spots:
 何度も言うけど、冷凍おかずはほんとに助かる。こういう朝から晩まで忙しい日でもしっかり栄養がある美味しい食事ができるのはありがたい。
 
 過去の自分に本気でありがとう🙏💕
+
+<p style="font-size:14px"><a href="/museum/dinner-0211/">このかぼちゃを冷凍した日（2月11日の夕ごはん） →</a></p>
 
 <aside class="tip" id="recipe" aria-label="鶏もも肉の黒酢あんかけの作り方">
   <p class="tip-head">鶏もも肉の黒酢あんかけ</p>

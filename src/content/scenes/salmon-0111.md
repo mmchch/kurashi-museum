@@ -5,6 +5,7 @@ tags: [料理]
 series: シャケ
 photo: /images/salmon-0111.jpg
 alt: フライパンの中の、キャベツや人参、ネギの上にシャケをのせて蒸し焼きにしたちゃんちゃん焼き
+zairyo: [魚]
 recipe: "#recipe"
 osusume: [夕ごはん]
 kodawari: [ラクして美味しく, 冷凍ストック]

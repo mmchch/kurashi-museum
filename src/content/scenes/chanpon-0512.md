@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/chanpon-0512.jpg
 alt: "白い器に、豚肉と野菜炒めをのせた豆乳ちゃんぽん風の麺とゆで卵"
+zairyo: [豚肉]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [家にあるもので, ラクして美味しく]
@@ -20,6 +21,8 @@ spots:
 日曜に思い立って激しく模様替えしまくり💨巨大なIKEAのソファ、本棚も工夫して移動完了🙌大量の本を買い取ってもらえばかなりスッキリ✨
 
 広々としたスペースができた〜🎶
+
+<p style="font-size:14px"><a href="/museum/chanpon-0219/">2月19日の土鍋の汁なしチャンポン →</a></p>
 
 <aside class="tip" id="recipe" aria-label="フライパンひとつで豆乳ちゃんぽん風の作り方">
   <p class="tip-head">フライパンひとつで豆乳ちゃんぽん風</p>

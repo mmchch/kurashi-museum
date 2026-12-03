@@ -5,6 +5,7 @@ tags: [料理, パン, 庭]
 series: シャケ
 photo: /images/salmon-0313.jpg
 alt: 木のテーブルに、パウンド型で焼いた黒糖パン、具沢山のハーブスープ、パセリソースをかけた鮭のソテー
+zairyo: [魚]
 osusume: [夕ごはん]
 kodawari: [冷凍ストック, 家にあるもので]
 spots:

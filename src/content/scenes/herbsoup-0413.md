@@ -5,6 +5,7 @@ tags: [料理, 庭, パン]
 series: [ランチ]
 photo: /images/herbsoup-0413.jpg
 alt: "花が咲く庭を背に、ハーブスープ、トーストしたフォカッチャとごぼうの唐揚げ、カニカマとトマトのサラダ"
+zairyo: [野菜]
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック, 作り置き]
 kufu:

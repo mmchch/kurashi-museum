@@ -5,6 +5,7 @@ tags: [料理, パン]
 series: [ランチ]
 photo: /images/omelet-0219.jpg
 alt: "お皿に、ケチャップをかけた具だくさんのオムレツと、トーストした人参メープルパン。奥にスープ"
+zairyo: [卵]
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック]
 stock:
@@ -21,6 +22,8 @@ spots:
 昨日の人参メープルパンをトーストして食べた。シナモン入れてないのに何故かシナモンの味がする。しっとりフワフワでパンも美味しい。
 
 窓全開にして太陽浴びながらの食事は幸せ😊💕
+
+<p style="font-size:14px"><a href="/museum/bread-0219/">同じ日に焼いた人参パン →</a><br /><a href="/museum/chanpon-0219/">同じ日の夕ごはん（チャンポン） →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>

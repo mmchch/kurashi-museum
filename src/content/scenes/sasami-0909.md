@@ -4,6 +4,7 @@ date: "2026-09-09"
 tags: [料理]
 photo: /images/sasami-0909.jpg
 alt: ステンレスの台の上に並んだタッパー。ブロッコリーと、手で裂いたササミ
+zairyo: [鶏肉]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [ラクして美味しく, 冷凍ストック]

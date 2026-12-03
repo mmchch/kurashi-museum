@@ -5,6 +5,7 @@ tags: [料理]
 series: [シャケ, ランチ]
 photo: /images/salmon-0112.jpg
 alt: 耐熱ガラス皿の中、ご飯の上にちゃんちゃん焼きととろけるチーズをのせて焼き、パセリをのせたドリア風。奥にスープ
+zairyo: [魚]
 recipe: "/museum/salmon-0111/#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [家にあるもので, 冷凍ストック]

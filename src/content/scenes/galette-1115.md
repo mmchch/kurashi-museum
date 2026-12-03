@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/galette-1115-1.jpg
 alt: "白いお皿にのせた、卵とアボカドとプチトマトをのせたそば粉のガレット"
+zairyo: [卵]
 extraPhotos:
   - { src: /images/galette-1115-2.jpg, alt: "そば粉のガレットのアップ。卵、アボカド、チーズ、プチトマト", caption: "2枚目。いかめしい顔だ💦" }
 tools: [tool-marble-pan]

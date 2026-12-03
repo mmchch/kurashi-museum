@@ -51,5 +51,5 @@ export async function museumItems() {
 }
 
 // ごはん帖：おすすめ・こだわりの名前 → URL
-export const gohanHref = (kind: 'osusume' | 'kodawari', name: string) => `/gohan/${kind}/${encodeURIComponent(name)}/`;
-export const GOHAN_KIND_LABEL = { osusume: 'こんな時におすすめ', kodawari: 'こだわりポイント' } as const;
+export const gohanHref = (kind: 'osusume' | 'kodawari' | 'zairyo', name: string) => `/gohan/${kind}/${encodeURIComponent(name)}/`;
+export const GOHAN_KIND_LABEL = { osusume: 'こんな時におすすめ', kodawari: 'こだわりポイント', zairyo: 'メインの材料' } as const;

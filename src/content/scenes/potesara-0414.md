@@ -5,6 +5,7 @@ tags: [料理, 庭]
 series: [ランチ]
 photo: /images/potesara-0414.jpg
 alt: "ウッドデッキの先に、花が色々咲いている緑の庭。手前のテーブルにポテサラとレタスとトルティーヤ"
+zairyo: [野菜]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック, ラクして美味しく]

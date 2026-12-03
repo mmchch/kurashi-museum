@@ -5,6 +5,7 @@ tags: [料理]
 series: シャケ
 photo: /images/salmon-1112.jpg
 alt: 木のテーブルに、シャケのハラミとブロッコリーときのこのパスタと、トマトとレーズンのサラダ
+zairyo: [魚]
 osusume: [夕ごはん]
 kodawari: [ラクして美味しく]
 kufu:

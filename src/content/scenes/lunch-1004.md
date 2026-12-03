@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/lunch-1004.jpg
 alt: "窓辺のテーブルに、ササミとブロッコリー、バナナケーキと蒸したサツマイモ、キウイ、わかめと油揚げの味噌汁"
+zairyo: [鶏肉]
 osusume: [ラクしたいランチ]
 kodawari: [冷凍ストック, ラクして美味しく]
 kufu:

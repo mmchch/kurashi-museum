@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/curry-0512.jpg
 alt: "お皿に、雑穀ご飯とトロトロのカレー。奥に野菜のスープ"
+zairyo: [鶏肉]
 osusume: [疲れた日の夕食, ラクしたいランチ]
 kodawari: [冷凍ストック]
 stock:

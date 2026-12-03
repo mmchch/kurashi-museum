@@ -5,6 +5,7 @@ tags: [料理]
 series: [ランチ]
 photo: /images/tebamoto-0219.jpg
 alt: "木のトレーに、耐熱ガラス皿の手羽元と茹で卵の煮物と雑穀ご飯、白菜の塩漬け、わかめのすまし汁"
+zairyo: [鶏肉, 卵]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [ラクして美味しく, 作り置き]
@@ -24,6 +25,8 @@ spots:
 簡単すまし汁は薄口醤油と塩、乾燥わかめを入れたお椀に熱湯注ぐだけ。これも私の定番だよ。
 
 ラクして美味しく、いいじゃない〜❤️
+
+<p style="font-size:14px"><a href="/museum/bread-0219/">同じ日に焼いた人参パン →</a><br /><a href="/museum/chanpon-0219/">同じ日の夕ごはん（チャンポン） →</a></p>
 
 <aside class="tip" id="recipe" aria-label="手羽元と茹で卵のさっぱり煮の作り方">
   <p class="tip-head">手羽元と茹で卵のさっぱり煮</p>

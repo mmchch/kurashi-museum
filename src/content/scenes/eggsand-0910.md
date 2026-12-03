@@ -5,6 +5,7 @@ tags: [料理, パン]
 series: [ランチ]
 photo: /images/eggsand-0910.jpg
 alt: "白いお皿に、エッグサラダとレタスとハムのサンドイッチとミニトマト。奥に緑のスープ"
+zairyo: [卵]
 recipe: "#recipe"
 osusume: [ラクしたいランチ]
 kodawari: [作り置き, ラクして美味しく]
