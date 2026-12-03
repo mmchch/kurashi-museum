@@ -13,6 +13,8 @@ kufu:
 kenko:
   - "去年の9月からコーヒーを飲まなくなって、夜中にトイレに起きることがほとんどなくなった。"
   - "なんといっても睡眠が良いことが私にとってはとても大事💡"
+extraPhotos:
+  - { src: /images/pancake-0318-2.jpg, alt: イチゴのシロップをのせたバナナのパンケーキのアップ }
 spots:
   - { card: pancake-0318-dish, x: 40, y: 60, popX: 3, popY: 10 }
 ---

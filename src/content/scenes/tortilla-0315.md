@@ -9,6 +9,9 @@ recipe: "#recipe"
 zairyo: [卵]
 osusume: [朝ごはん]
 kodawari: [冷凍ストック]
+extraPhotos:
+  - { src: /images/tortilla-0315-2.jpg, alt: 半分に切ったトルティーヤの卵包み }
+  - { src: /images/tortilla-0315-3.jpg, alt: トマトとほうれん草、ベーコン、卵がはみ出したトルティーヤの卵包みのアップ }
 spots:
   - { card: tortilla-0315-dish, x: 50, y: 45, popX: 3, popY: 70 }
 ---

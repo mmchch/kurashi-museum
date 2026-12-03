@@ -8,6 +8,8 @@ alt: "丸い網の上に並んだ、梅ジャムが焼けてはみ出したマ�
 kodawari: [冷凍ストック]
 stock:
   - "冷凍保存していつでも食べれる幸せ💕"
+extraPhotos:
+  - { src: /images/muffin-0311-2.jpg, alt: マフィン型の中で、梅ジャムがはみ出して焼けたマフィン }
 spots:
   - { card: ume-muffin, x: 50, y: 45, popX: 3, popY: 70 }
 ---
