@@ -8,6 +8,9 @@ alt: 木のテーブルに、パウンド型で焼いた黒糖パン、具沢山
 zairyo: [魚]
 osusume: [夕ごはん]
 kodawari: [冷凍ストック, 家にあるもので]
+extraPhotos:
+  - { src: /images/salmon-0313-2.jpg, alt: 切った黒糖パンと、ハーブスープと鮭のソテー }
+  - { src: /images/salmon-0313-3.jpg, alt: 木のお椀の具沢山のハーブスープのアップ }
 spots:
   - { card: salmon-saute, x: 55, y: 85, popX: 3, popY: 10 }
   - { card: kokuto-bread, x: 62, y: 18, popX: 3, popY: 40 }
