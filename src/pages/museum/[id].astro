@@ -10,6 +10,8 @@ export async function getStaticPaths() {
 const { scene } = Astro.props;
 const { Content } = await render(scene);
 const d = scene.data;
+const today = new Date().toISOString().slice(0, 10);
+const notice = d.notice && (!d.notice.until || d.notice.until >= today) ? d.notice : null;
 // ごはん帖：道具のカード
 const toolCards = d.tools.length ? (await getCollection('cards', (c) => d.tools.includes(c.id))) : [];
 const hasGohan = !!d.recipe || d.tools.length > 0 || d.osusume.length > 0 || d.kodawari.length > 0 || d.zairyo.length > 0 || d.stock.length > 0 || d.kufu.length > 0 || d.kenko.length > 0;
@@ -26,6 +28,7 @@ const seriesList = d.series.map((name) => ({
     <div class="right">
       <p class="label">{[dateLabel(d.date), ...d.tags].join(' ・ ')}</p>
       <h1 class="hand" style="margin:0 0 28px;font-size:32px;line-height:1.5">{d.title}</h1>
+      {notice && <p class="notice"><a href={notice.href} target={notice.href.startsWith("http") ? "_blank" : undefined} rel="noopener">📣 {notice.text}</a></p>}
       <div class="prose"><Content /></div>
       {hasGohan && (
         <aside class="gohan-box" aria-label="このごはんのこと">

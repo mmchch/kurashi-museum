@@ -20,6 +20,8 @@ const rooms = ROOMS.map((r) => ({
   })),
 }));
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
+const todayStr = new Date().toISOString().slice(0, 10);
+const recent = (await getCollection('scenes', (s) => s.data.recent)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date)).slice(0, 4);
 const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセイ' && c.data.page)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
 <Base greeting>
@@ -33,6 +35,26 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
     </div>
   </section>
 
+  {recent.length > 0 && (
+  <section id="recent" class="wrap" style="padding-bottom:56px">
+    <h2 class="hand" style="margin:0 0 16px;font-size:26px">最近の展示</h2>
+    <ul class="recent-list">
+      {recent.map((s) => {
+        const n = s.data.notice && (!s.data.notice.until || s.data.notice.until >= todayStr) ? s.data.notice : null;
+        return (
+          <li>
+            <a href={`/museum/${s.id}/`}>
+              <img src={s.data.photo} alt={s.data.alt} loading="lazy" />
+              <span class="r-date">{dateLabel(s.data.date)}</span>
+              <span class="r-title">{s.data.title}</span>
+            </a>
+            {n && <a class="r-notice" href={n.href} target={n.href.startsWith('http') ? '_blank' : undefined} rel="noopener">📣 {n.text}</a>}
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+  )}
   <section id="museum" class="wrap rooms-wrap">
     <h2 class="hand" style="margin:0;font-size:30px">めぐみ博物館</h2>
     <p style="margin:4px 0 24px;font-size:14px;color:var(--sub)">見たい部屋を押すと、中の小部屋が開きます。</p>

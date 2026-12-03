@@ -17,7 +17,7 @@ spots:
 冬のリビングは、日差しが部屋の真ん中くらいまで入ってくる☀️人数が少ない時は、リビングでヨガクラスすることもある💡中庭と空も雲も見える✨<br />
 皆さんとこの空間を楽しめるのは、本当にうれしい❤️
 
-<p style="font-size:14px"><a href="/museum/breakfast-1112/">同じ日の朝ごはん（朝日と木漏れ日） →</a><br /><a href="https://shizen-megumi.pages.dev/" target="_blank" rel="noopener">ヨガクラスのこと（教室のサイト） →</a></p>
+<p style="font-size:14px"><a href="/museum/breakfast-1112/">同じ日の朝ごはん（朝日と木漏れ日） →</a><br /><a href="/museum/yoga-1118/">紅葉のころのリビングのヨガクラス（11月18日） →</a><br /><a href="https://shizen-megumi.pages.dev/" target="_blank" rel="noopener">ヨガクラスのこと（教室のサイト） →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>

@@ -2,6 +2,8 @@
 title: 足上げてと言われたから上げてみた
 date: "2026-11-01"
 tags: [旅, コーデ, 音とからだ]
+recent: true
+notice: { text: "12月13日（日）は「あかるいきざしのマルシェ」へ。告知はインスタで →", href: "https://www.instagram.com/p/DgcOU7AmLLH/", until: "2026-12-13" }
 photo: /images/rose-garden-1101.jpg
 alt: 青空の下、山口県徳山市のバラ園。水色のTシャツで片足を高く上げるめぐみ。肩にオレンジのショルダー、手にピンクのエコバッグ
 spots:

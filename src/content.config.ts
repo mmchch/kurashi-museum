@@ -14,6 +14,8 @@ const scenes = defineCollection({
     stock: z.array(z.string()).default([]),     // 保存食・作り置きのアイディア（本人の言葉のまま）
     kufu: z.array(z.string()).default([]),      // 私の工夫・こだわり（本人の言葉のまま）
     kenko: z.array(z.string()).default([]),     // からだのこと・健康のヒント（本人の言葉のまま）
+    recent: z.boolean().default(false),         // トップの「最近の展示」に出す
+    notice: z.object({ text: z.string(), href: z.string(), until: z.string().optional() }).optional(), // お知らせ（告知へのリンク）
     // ごはん帖（料理の展示どうしをつなぐ）
     recipe: z.string().optional(),      // レシピの場所（例：#recipe、/museum/bread-1004/#recipe）
     tools: z.array(z.string()).default([]),     // こだわりの道具（kind: 道具 のカードのファイル名）
