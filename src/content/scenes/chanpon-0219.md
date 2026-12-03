@@ -4,7 +4,7 @@ date: "2026-02-19"
 tags: [料理]
 photo: /images/chanpon-0219.jpg
 alt: "土鍋に、豚こまとモヤシとキャベツと人参、玉ねぎを入れてネギを散らした汁なしのチャンポン。木のスプーンと箸"
-recipe: "#recipe"
+recipe: "/museum/chanpon-0512/#recipe"
 tools: [tool-donabe]
 osusume: [夕ごはん]
 kodawari: [ラクして美味しく, 冷凍ストック, 安く美味しく]
@@ -25,14 +25,7 @@ spots:
 
 よく寝て、美味しい食事して、朝の太陽☀️浴びながら散歩して、毎日、自分の身体と細胞の皆さんと共に、しっかり生きてる❤️
 
-<p style="font-size:14px"><a href="/museum/chanpon-0512/">同じ豆乳味の、5月12日の豆乳ちゃんぽん風 →</a><br /><a href="/museum/bread-0219/">同じ日に焼いた人参パン →</a></p>
-
-<aside class="tip" id="recipe" aria-label="土鍋の汁なし豆乳チャンポンの作り方">
-  <p class="tip-head">土鍋の汁なし豆乳チャンポン</p>
-  <p><b>材料</b>：チャンポン麺／冷凍していた豚こま／モヤシ／キャベツ／冷凍千切り人参／玉ねぎ／生姜<br />豆乳・塩・薄口醤油少々・白胡椒</p>
-  <p>1. 豚こまと野菜、生姜を入れて、白胡椒を振る。<br />
-  2. チャンポン麺を入れ、豆乳と塩、薄口醤油少々で味付け。汁はほとんどなしで。</p>
-</aside>
+<p style="font-size:14px"><a href="/museum/chanpon-0512/#recipe">作り方は5月12日の豆乳ちゃんぽん風と同じ →</a><br /><a href="/museum/bread-0219/">同じ日に焼いた人参パン →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
