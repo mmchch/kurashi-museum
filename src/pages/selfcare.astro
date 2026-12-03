@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { dateLabel } from '../lib';
+// 自分を励ますセルフケアのことば
+// 1行足すだけで増やせる。scene は言葉が生まれた日の展示（src/content/scenes のファイル名）
+const WORDS: { date: string; scene: string; lines: string[] }[] = [
+  { date: '2025-12-19', scene: 'bobura-1219', lines: ['過去が原因ではなく、', '未来が原因で今がある。'] },
+  { date: '2025-12-24', scene: 'lunch-251224', lines: ['やる気がある時に、栄養あるものをいっぱいストックして、', '身体を健やかにタモツ💨'] },
+  { date: '2025-12-24', scene: 'dinner-251224', lines: ['ありがとう細胞の皆さんたち❤️'] },
+  { date: '2025-12-27', scene: 'survival-251227', lines: ['美味しいご飯を食べて、', 'よく眠れるのがとにかくうれしい。'] },
+  { date: '2025-12-30', scene: 'rebanira-251230', lines: ['ちゃんと食べて、ちゃんと寝る。', '当たり前のことがちゃんとできてることに今日も感謝🙏✨'] },
+  { date: '2026-01-03', scene: 'broccoli-260103', lines: ['料理をすることで気を紛らわせて、', '栄養も摂れていいね♪'] },
+  { date: '2026-02-11', scene: 'dinner-0211', lines: ['未来の私がきっと喜ぶから頑張れる💨'] },
+  { date: '2026-02-19', scene: 'chanpon-0219', lines: ['よく寝て、美味しい食事して、', '朝の太陽☀️浴びながら散歩して、', '毎日、自分の身体と細胞の皆さんと共に、', 'しっかり生きてる❤️'] },
+  { date: '2026-03-11', scene: 'muffin-0311', lines: ['頑張って作ってくれた過去の自分に', '感謝しながら食べる日を楽しみに♪'] },
+  { date: '2026-03-13', scene: 'salmon-0313', lines: ['美味しいものを食べると幸せ感じる。', 'それが一番だね。'] },
+  { date: '2026-03-13', scene: 'salmon-0313', lines: ['それがいいね。', 'それをどんどん自分にさせてあげよー👏'] },
+  { date: '2026-03-15', scene: 'tara-0315', lines: ['今日も美味しい日だった、', 'ありがとう自分🙏❤️😊'] },
+  { date: '2026-03-18', scene: 'creampasta-0318', lines: ['見た目を気にしてる場合じゃない。', 'それでもよかと💕'] },
+  { date: '2026-04-17', scene: 'oilpasta-0417', lines: ['いいじゃない、', '好きなものを食べて幸せ感じても〜💕'] },
+  { date: '2026-04-19', scene: 'buri-0419', lines: ['ありがたいな〜、恵まれてるな〜'] },
+  { date: '2026-05-20', scene: 'tenshin-0520', lines: ['簡単で美味しく栄養があれば', 'いいんでない？'] },
+  { date: '2026-07-18', scene: 'curry-0718', lines: ['私はやっぱり、人と繋がるのが好き、', '踊るのが好き、歌うのが好き、', '楽器を奏でるのが好き、', '知らない世界を知ることが好き。'] },
+  { date: '2026-08-01', scene: 'shishito-0801', lines: ['これからワクワクの予感しかないッ！'] },
+  { date: '2026-08-03', scene: 'hiyashi-0803', lines: ['人間の世界も捨てたもんじゃない✨'] },
+  { date: '2026-09-08', scene: 'salmonpasta-0908', lines: ['いたわればいたわるほど、', '体はちゃんと応えてくれる。'] },
+  { date: '2026-10-04', scene: 'dinner-1004', lines: ['過去の自分にありがとよ🙏✨'] },
+];
+const scenes = new Map((await getCollection('scenes')).map((s) => [s.id, s]));
+---
+<Base title="自分を励ますセルフケアのことば">
+  <main>
+    <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
+      <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">自分を励ます<br />セルフケアのことば</h1>
+      <p class="hand" style="margin:0;font-size:22px;line-height:2">どんな時も自分を救うのは自分。<br />その自分をとことん大切にしようxoxo</p>
+      <aside class="tip" aria-label="xoxo の意味" style="text-align:left;margin-top:32px">
+        <p class="tip-head">xoxo って？</p>
+        <p><b>xoxo</b>（エックスオーエックスオー）＝ hugs and kisses（ハグとキス）。<b>x</b> がキス、<b>o</b> が両腕で抱きしめるハグの形。</p>
+        <p class="tip-sub">英語の手紙やメッセージの最後に「愛をこめて」の気持ちで書く印。ここでは、自分自身へのハグとキス。</p>
+      </aside>
+    </div>
+    <section style="background:var(--bg2);padding-bottom:40px">
+      {WORDS.map((w) => {
+        const s = scenes.get(w.scene);
+        return (
+          <div class="narrow" style="padding-top:48px;padding-bottom:16px;text-align:center">
+            <p class="hand" style="margin:0;font-size:22px;line-height:2;font-weight:400">{w.lines.map((l, n) => <>{n > 0 && <br />}{l}</>)}</p>
+            <p style="margin:16px 0 0;font-size:13px;color:var(--mute)">{dateLabel(w.date)}</p>
+            {s && (
+              <a href={`/museum/${w.scene}/`} style="display:inline-flex;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:var(--ink);text-decoration:none">
+                <img src={s.data.photo} alt="" loading="lazy" style="width:56px;height:56px;object-fit:cover;border-radius:4px" />
+                <span>この言葉が生まれた日 →</span>
+              </a>
+            )}
+          </div>
+        );
+      })}
+    </section>
+    <p class="narrow" style="padding:40px 0 88px;font-size:14px;text-align:center"><a href="/kotoba/">ことば・エッセイへ →</a>　<a href="/gohan/">ごはん帖へ →</a></p>
+  </main>
+</Base>
