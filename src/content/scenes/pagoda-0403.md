@@ -19,5 +19,5 @@ spots:
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>weeping cherry tree</b> ＝ 枝垂れ桜。<b>three-story pagoda</b> ＝ 三重の塔。</p>
-  <p class="tip-sub"><b>Walking is medicine.</b> ＝ 歩くことは薬（友達がくれた英語のコメントから）。</p>
+  <p class="tip-sub"><b>Walking is medicine.</b> ＝ 歩くことは薬になる。</p>
 </aside>
