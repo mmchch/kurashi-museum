@@ -14,4 +14,4 @@ spots:
 
 最後の写真→15年以上前のおじさんの梅干し。おじさんの梅は引っ越ししてもらって、その容器を今年の梅に使用した🫙
 
-<p style="font-size:14px"><a href="/museum/ume-0723/">← 梅干しづくり（7月23日）へ</a></p>
+<p style="font-size:14px"><a href="/museum/ume-0723/">← 梅干しづくり（7月23日）へ</a><br /><a href="https://note.com/eigokobo/n/n7a6718530f85" target="_blank" rel="noopener">noteの記事「15年越しの梅干しと、届いた愛― 見えないところで、今も誰かがそっと支えてくれている ―」 →</a></p>

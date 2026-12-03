@@ -20,7 +20,7 @@ spots:
 
 このお弁当、ちょっと見た目はさびしいけど美味しくて、量もちょうどよかった❤️
 
-<p style="font-size:14px"><a href="/museum/eggsand-0910/#recipe">エッグサラダサンドの作り方 →</a></p>
+<p style="font-size:14px"><a href="/museum/meet-0829/">このお弁当を持って出かけた日 →</a><br /><a href="/museum/eggsand-0910/#recipe">エッグサラダサンドの作り方 →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
