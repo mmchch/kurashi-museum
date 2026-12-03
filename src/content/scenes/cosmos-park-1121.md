@@ -2,6 +2,7 @@
 title: コスモス公園でチョロッとだけヨガ
 date: "2026-11-21"
 tags: [近くの風景, 音とからだ, コーデ]
+recent: true
 photo: /images/cosmos-yoga-1.jpg
 alt: 近くのコスモス公園。青空の下、コスモスを背にヨガのポーズをとるめぐみ
 extraPhotos:
