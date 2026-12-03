@@ -28,7 +28,14 @@ const seriesList = d.series.map((name) => ({
     <div class="right">
       <p class="label">{[dateLabel(d.date), ...d.tags].join(' ・ ')}</p>
       <h1 class="hand" style="margin:0 0 28px;font-size:32px;line-height:1.5">{d.title}</h1>
-      {notice && <p class="notice"><a href={notice.href} target={notice.href.startsWith("http") ? "_blank" : undefined} rel="noopener">📣 {notice.text}</a></p>}
+      {notice && notice.detail.length === 0 && <p class="notice"><a href={notice.href} target={notice.href.startsWith("http") ? "_blank" : undefined} rel="noopener">📣 {notice.text}</a></p>}
+      {notice && notice.detail.length > 0 && (
+        <aside class="notice-box" aria-label="お知らせ">
+          {notice.title && <p class="nb-title">{notice.title}</p>}
+          {notice.detail.map((l) => <p set:html={l} />)}
+          <p><a href={notice.href} target="_blank" rel="noopener">ご予約・くわしくはインスタの告知へ →</a></p>
+        </aside>
+      )}
       <div class="prose"><Content /></div>
       {hasGohan && (
         <aside class="gohan-box" aria-label="このごはんのこと">

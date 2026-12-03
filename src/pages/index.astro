@@ -21,7 +21,11 @@ const rooms = ROOMS.map((r) => ({
 }));
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
 const todayStr = new Date().toISOString().slice(0, 10);
-const recent = (await getCollection('scenes', (s) => s.data.recent)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date)).slice(0, 4);
+const recent = (await getCollection('scenes', (s) => s.data.recent)).sort((a, b) => {
+  const na = a.data.notice && (!a.data.notice.until || a.data.notice.until >= todayStr) ? 1 : 0;
+  const nb = b.data.notice && (!b.data.notice.until || b.data.notice.until >= todayStr) ? 1 : 0;
+  return nb - na || dateKey(b.data.date) - dateKey(a.data.date);
+}).slice(0, 4); // お知らせ中の展示が先頭
 const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセイ' && c.data.page)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
 <Base greeting>

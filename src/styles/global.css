@@ -174,3 +174,6 @@ html{scroll-padding-top:16px}
 .recent-list .r-title{display:block;font-size:14px;line-height:1.6}
 .recent-list .r-notice,.notice a{display:inline-block;margin-top:8px;font-size:13px;line-height:1.6;padding:6px 12px;border-radius:999px;background:var(--bg2);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
 .notice{margin:-12px 0 24px}
+.notice-box{margin:0 0 28px;padding:16px 18px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-size:14px;line-height:1.8}
+.notice-box p{margin:0 0 6px}
+.notice-box .nb-title{font-weight:700;font-size:15px}
