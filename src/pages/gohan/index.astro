@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import GohanGrid from '../../components/GohanGrid.astro';
+import { dateKey, gohanHref } from '../../lib';
+const meals = (await getCollection('scenes', (s) => s.data.tags.includes('料理'))).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
+const uniq = (xs: string[]) => [...new Set(xs)];
+const osusume = uniq(meals.flatMap((s) => s.data.osusume));
+const kodawari = uniq(meals.flatMap((s) => s.data.kodawari));
+const tools = await getCollection('cards', (c) => c.data.kind === '道具');
+const recipes = meals.filter((s) => s.data.recipe && s.data.recipe.startsWith('#'));
+---
+<Base title="ごはん帖">
+  <main class="wrap" style="padding-top:48px;padding-bottom:88px">
+    <h1 class="hand" style="margin:0 0 8px;font-size:32px">ごはん帖</h1>
+    <p style="color:var(--sub);margin:0 0 32px">ふだんのランチや夕ごはん、パンやおやつ。レシピ、こだわりの道具、こんな時におすすめ、こだわりポイントからたどれます。</p>
+
+    <section style="margin-bottom:28px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">こんな時におすすめ</h2>
+      <div>{osusume.map((n) => <a class="chip sm" href={gohanHref('osusume', n)}>{n}</a>)}</div>
+    </section>
+    <section style="margin-bottom:28px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">こだわりポイント</h2>
+      <div>{kodawari.map((n) => <a class="chip sm" href={gohanHref('kodawari', n)}>{n}</a>)}</div>
+    </section>
+    <section style="margin-bottom:28px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">こだわりの道具</h2>
+      <div>{tools.map((t) => <a class="chip sm" href={`/stories/${t.id}/`}>{t.data.title}</a>)}</div>
+    </section>
+    <section style="margin-bottom:40px">
+      <h2 class="hand" style="font-size:20px;margin:0 0 10px">レシピ</h2>
+      <div>{recipes.map((s) => <a class="chip sm" href={`/museum/${s.id}/#recipe`}>{s.data.title}</a>)}</div>
+    </section>
+
+    <h2 class="hand" style="font-size:22px;margin:0 0 16px">ぜんぶのごはん</h2>
+    <GohanGrid items={meals} />
+  </main>
+</Base>

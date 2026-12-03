@@ -5,6 +5,7 @@ tags: [料理, 手作り, パン, 庭]
 series: フォカッチャ
 photo: /images/focaccia-0411.jpg
 alt: 天板のシリコンマットの上で、ふっくら焼き上がった丸いローズマリーのフォカッチャ
+osusume: [夕ごはん]
 spots:
   - { card: focaccia-oven, x: 50, y: 55, popX: 3, popY: 10 }
 ---

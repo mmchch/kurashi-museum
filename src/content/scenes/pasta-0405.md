@@ -5,6 +5,8 @@ tags: [料理, パン]
 series: フォカッチャ
 photo: /images/pasta-0405.jpg
 alt: 木のテーブルに、アスパラベーコンのパスタとフォカッチャ、トマトとカニカマのサラダ、かぼちゃのスープが入った土鍋
+osusume: [疲れた日の夕食]
+kodawari: [ラクして美味しく, 家にあるもので]
 spots:
   - { card: asupara-bacon, x: 50, y: 70, popX: 3, popY: 10 }
   - { card: focaccia-garlic, x: 76, y: 50, popX: 3, popY: 10 }

@@ -4,6 +4,10 @@ date: "2026-04-29"
 tags: [料理]
 photo: /images/curry-0429.jpg
 alt: 木のテーブルに、鶏もも肉と野菜のカレーライス、サラダ、小松菜と大根葉のスープが入った土鍋
+recipe: "#recipe"
+tools: [tool-staub]
+osusume: [夕ごはん]
+kodawari: [冷凍ストック]
 spots:
   - { card: natsukashi-curry, x: 62, y: 72, popX: 3, popY: 10 }
 ---

@@ -5,6 +5,10 @@ tags: [料理, 手作り]
 series: バナナケーキ
 photo: /images/banana-0801.jpg
 alt: 庭の緑が見える窓辺のテーブルで、網の上のオーツとレーズン入りのバナナケーキと、枝付きのトマト
+recipe: "/museum/banana-0403/#recipe"
+tools: [tool-rice-cooker]
+osusume: [ラクしたいランチ]
+kodawari: [ラクして美味しく, 冷凍ストック]
 spots:
   - { card: banana-cake, x: 52, y: 58, popX: 3, popY: 10 }
 ---

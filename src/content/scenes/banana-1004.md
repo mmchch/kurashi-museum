@@ -5,6 +5,9 @@ tags: [料理, 手作り, パン]
 series: バナナケーキ
 photo: /images/banana-1004.jpg
 alt: 網の上に、細長い型で焼いたレーズン入りのバナナケーキと、クープを入れた焼きたての丸パンがたくさん
+recipe: "/museum/banana-0403/#recipe"
+osusume: [ラクしたいランチ]
+kodawari: [冷凍ストック]
 spots:
   - { card: banana-cake, x: 40, y: 62, popX: 3, popY: 10 }
   - { card: marupan, x: 72, y: 38, popX: 3, popY: 60 }

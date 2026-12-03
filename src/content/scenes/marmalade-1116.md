@@ -8,6 +8,9 @@ extraPhotos:
   - { src: /images/marmalade-1116-mouse.jpg, alt: 葉っぱ付きの巨大な柚子の横に、大きさ比べのパソコンのマウス, caption: "デカさが伝わるようマウスを置いてみた" }
   - { src: /images/marmalade-1116-yuzu.jpg, alt: 庭が見える窓辺のテーブルに置いた、葉っぱ付きの巨大な柚子 }
   - { src: /images/marmalade-1116-prep.jpg, alt: 台所に並んだ、千切りの皮とワタのバット、果肉のボウル、お茶パックに入れた房と種、赤いストウブ鍋, caption: "煮込む前" }
+recipe: "#recipe"
+tools: [tool-staub]
+osusume: [朝ごはん]
 spots:
   - { card: yuzu-marmalade, x: 67, y: 55, popX: 3, popY: 10 }
 ---
@@ -35,8 +38,6 @@ spots:
 <p style="font-size:14px"><a href="/museum/bread-1004/">手作りの食パン →</a></p>
 
 今回作った巨大柚子マーマレードも1ヶ月くらい置いた方がさらに美味しくなるから、しばらく我慢だな。
-
-<p style="font-size:14px"><a href="/museum/shokupan-1004/">マーマレードをのせる食パンの話 → 豆乳と全粒粉入りの食パン（6週間前）</a></p>
 
 <aside class="tip" aria-label="巨大な柚子のマーマレードのコツ">
   <p class="tip-head">巨大な柚子のマーマレードのコツ（かんたん版）</p>

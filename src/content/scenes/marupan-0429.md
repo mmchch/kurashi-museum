@@ -4,6 +4,9 @@ date: "2026-04-29"
 tags: [料理, 手作り, パン]
 photo: /images/marupan-0429.jpg
 alt: 網の上に並んだ、粉を振ってクープを入れた丸パン。奥に銅の天板
+recipe: "/museum/bread-1004/#recipe"
+tools: [tool-home-bakery]
+kodawari: [冷凍ストック]
 spots:
   - { card: marupan, x: 70, y: 77, popX: 3, popY: 10 }
 ---

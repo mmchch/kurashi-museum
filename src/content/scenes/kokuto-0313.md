@@ -4,6 +4,8 @@ date: "2026-03-13"
 tags: [料理, 手作り, パン]
 photo: /images/kokuto-0313.jpg
 alt: コンロの上の赤いストウブ鍋の手前、網の上で冷ましている山が2つの黒糖パン
+osusume: [夕ごはん]
+kodawari: [家にあるもので]
 spots:
   - { card: kokuto-bread, x: 60, y: 62, popX: 3, popY: 10 }
 ---

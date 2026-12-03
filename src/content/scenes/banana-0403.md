@@ -5,6 +5,10 @@ tags: [料理, 手作り]
 series: バナナケーキ
 photo: /images/banana-0403.jpg
 alt: 網の上の、炊飯器で焼いたオートミール入りの丸いバナナケーキ
+recipe: "#recipe"
+tools: [tool-rice-cooker]
+osusume: [ラクしたいランチ]
+kodawari: [ラクして美味しく, 冷凍ストック]
 spots:
   - { card: banana-cake, x: 50, y: 50, popX: 3, popY: 10 }
 ---

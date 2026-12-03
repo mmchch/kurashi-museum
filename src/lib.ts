@@ -49,3 +49,7 @@ export async function museumItems() {
     ...stories.map((c) => ({ href: `/stories/${c.id}/`, title: c.data.title, photo: c.data.photo!, alt: c.data.alt ?? '', tags: c.data.tags, date: c.data.date })),
   ].sort((a, b) => dateKey(b.date) - dateKey(a.date));
 }
+
+// ごはん帖：おすすめ・こだわりの名前 → URL
+export const gohanHref = (kind: 'osusume' | 'kodawari', name: string) => `/gohan/${kind}/${encodeURIComponent(name)}/`;
+export const GOHAN_KIND_LABEL = { osusume: 'こんな時におすすめ', kodawari: 'こだわりポイント' } as const;

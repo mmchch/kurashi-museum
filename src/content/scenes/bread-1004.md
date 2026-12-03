@@ -8,6 +8,10 @@ extraPhotos:
   - { src: /images/bread-1004-pan.jpg, alt: コンロの上、赤いストウブ鍋の手前で、食パン型に入ったまま焼き上がった食パン, caption: "焼き上がり" }
   - { src: /images/bread-1004-dough.jpg, alt: 食パン型の中でふくらんだ、焼く前の2つの生地, caption: "焼く前" }
   - { src: /images/bread-1004-slices.jpg, alt: 赤いまな板の上に並んだ、スライスした食パン, caption: "スライスしたところ" }
+recipe: "#recipe"
+tools: [tool-home-bakery, tool-electric-slicer]
+osusume: [朝ごはん]
+kodawari: [冷凍ストック]
 spots:
   - { card: tonyu-bread, x: 50, y: 40, popX: 3, popY: 60 }
 ---

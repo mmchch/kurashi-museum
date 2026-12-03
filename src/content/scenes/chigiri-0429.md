@@ -4,6 +4,8 @@ date: "2026-04-29"
 tags: [料理, 手作り, パン]
 photo: /images/chigiri-0429.jpg
 alt: 網の上に置いた角型の中で、こんがり焼き上がった16個のちぎりパン
+recipe: "/museum/bread-1004/#recipe"
+tools: [tool-home-bakery]
 spots:
   - { card: chigiri-pan, x: 50, y: 50, popX: 3, popY: 10 }
 ---

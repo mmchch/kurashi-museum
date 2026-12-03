@@ -5,6 +5,9 @@ tags: [料理, 手作り, パン, 庭]
 series: フォカッチャ
 photo: /images/focaccia-0403.jpg
 alt: お皿の上の、フライパンで焼いてこんがり焼き目のついた、ふっくら丸いローズマリーのフォカッチャ
+recipe: "#recipe"
+osusume: [夕ごはん]
+kodawari: [ラクして美味しく]
 spots:
   - { card: focaccia-garlic, x: 50, y: 45, popX: 3, popY: 70 }
 ---

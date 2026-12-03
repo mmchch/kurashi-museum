@@ -5,6 +5,8 @@ tags: [料理, 手作り, パン, 庭]
 series: フォカッチャ
 photo: /images/focaccia-250510.jpg
 alt: 天板の上の、庭のローズマリーと粗塩を散らした焼きたての丸いフォカッチャ
+recipe: "/museum/focaccia-0403/#recipe"
+osusume: [夕ごはん]
 spots:
   - { card: focaccia, x: 55, y: 50, popX: 3, popY: 10 }
 ---

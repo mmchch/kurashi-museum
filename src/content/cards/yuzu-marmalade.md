@@ -7,5 +7,5 @@ photo: /images/marmalade-1116-1.jpg
 alt: 手作りの柚子マーマレードが入った大きな瓶が2つ
 hitokoto:
   - 朝食に手作り全粒粉の食パンにマーマレードを塗って食べる時間が幸せ
-related: [zenryufun-shokupan]
+related: [tonyu-bread]
 ---

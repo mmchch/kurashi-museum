@@ -96,3 +96,18 @@ a.dot{text-decoration:none}
 .extra-photos figure{margin:0}
 .extra-photos img{width:100%;height:auto;display:block;border-radius:4px}
 .extra-photos figcaption{font-size:14px;line-height:1.7;color:var(--sub);margin-top:8px}
+
+/* ごはん帖 */
+.chip.sm{padding:4px 12px;font-size:13px;display:inline-block;margin:0 6px 6px 0}
+.gohan-box{margin:32px 0;padding:18px 20px;border-radius:6px;background:var(--bg2)}
+.gohan-box p{margin:0 0 10px;font-size:14px;line-height:1.8}
+.gohan-box p:last-child{margin-bottom:0}
+.gohan-head{font-weight:700;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.gohan-head a{font-weight:400;font-size:13px}
+.gohan-k{display:block;font-size:12px;color:var(--sub);margin-bottom:4px}
+.gohan-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.gohan-grid a{text-decoration:none;color:var(--ink);display:block}
+.gohan-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
+.gohan-grid .d{display:block;font-size:12px;color:var(--sub);margin-top:6px}
+.gohan-grid .t{display:block;font-size:14px;line-height:1.5}
+.gohan-grid .r{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;background:var(--bg2);margin-top:4px}

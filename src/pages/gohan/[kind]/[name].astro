@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import GohanGrid from '../../../components/GohanGrid.astro';
+import { dateKey, GOHAN_KIND_LABEL } from '../../../lib';
+export async function getStaticPaths() {
+  const scenes = await getCollection('scenes');
+  const paths: any[] = [];
+  for (const kind of ['osusume', 'kodawari'] as const) {
+    const names = [...new Set(scenes.flatMap((s) => s.data[kind]))];
+    for (const name of names) paths.push({ params: { kind, name } });
+  }
+  return paths;
+}
+const { kind, name } = Astro.params as { kind: 'osusume' | 'kodawari'; name: string };
+const items = (await getCollection('scenes', (s) => s.data[kind].includes(name))).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
+---
+<Base title={`${name}｜ごはん帖`}>
+  <main class="wrap" style="padding-top:48px;padding-bottom:88px">
+    <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
+    <p class="label">{GOHAN_KIND_LABEL[kind]}</p>
+    <h1 class="hand" style="margin:0 0 28px;font-size:30px">{name}</h1>
+    <GohanGrid items={items} />
+  </main>
+</Base>
