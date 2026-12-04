@@ -29,6 +29,8 @@ MCTオイルもちょいかけてさらにエネルギー増し増しに💡
 
 4時間踊りまくるエネルギーをしっかり蓄えられて、味覚も満たされる至福のランチだった✨
 
+<p style="font-size:14px"><a href="https://note.com/eigokobo/n/n055ac1706599" target="_blank" rel="noopener">noteの記事「40代後半の体とMCTオイル〜絵本で分かる元気の秘密〜」 →</a></p>
+
 <aside class="tip" id="recipe" aria-label="豚こまと野菜のオイスター炒めの作り方">
   <p class="tip-head">豚こまと野菜のオイスター炒め</p>
   <p><b>材料</b>：豚こま（片栗粉をまぶす）／ニンジン／ピーマン／小松菜／オイスターソース・胡椒（調味料は目分量）</p>

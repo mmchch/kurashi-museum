@@ -28,7 +28,7 @@ spots:
 明日はまた新しい体験が待ってる💨どうなるか未知の世界だけど、心を開いて楽しもう♪<br />
 未知の世界だからこそ、可能性は無限大！
 
-<p style="font-size:14px"><a href="/museum/breakfast-0830/">3日前の朝ごはん（緑のスムージーの作り方） →</a></p>
+<p style="font-size:14px"><a href="/museum/breakfast-0830/">3日前の朝ごはん（緑のスムージーの作り方） →</a><br /><a href="https://note.com/eigokobo/n/n055ac1706599" target="_blank" rel="noopener">noteの記事「40代後半の体とMCTオイル〜絵本で分かる元気の秘密〜」 →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>

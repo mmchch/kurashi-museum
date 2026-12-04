@@ -42,7 +42,7 @@ spots:
 遠慮なく突き進むよ。<br />
 とことん、自分になるよ💨
 
-<p style="font-size:14px"><a href="/museum/breakfast-0902/">3日後の朝ごはん →</a></p>
+<p style="font-size:14px"><a href="/museum/breakfast-0902/">3日後の朝ごはん →</a><br /><a href="https://note.com/eigokobo/n/n055ac1706599" target="_blank" rel="noopener">noteの記事「40代後半の体とMCTオイル〜絵本で分かる元気の秘密〜」 →</a></p>
 
 <aside class="tip" id="recipe" aria-label="毎朝の緑のスムージーの作り方">
   <p class="tip-head">毎朝の緑のスムージー</p>
