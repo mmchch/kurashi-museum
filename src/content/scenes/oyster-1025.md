@@ -15,6 +15,7 @@ kufu:
   - "MCTオイルもちょいかけてさらにエネルギー増し増しに💡"
 spots:
   - { card: oyster-1025-dish, x: 35, y: 70, popX: 3, popY: 10 }
+  - { card: soup-oyu, x: 22, y: 30, popX: 3, popY: 45 }
 ---
 
 今夜は待ちに待ったダンスイベント rakugen なので、ランチもしっかり作ってエネルギーチャージ💪✨
