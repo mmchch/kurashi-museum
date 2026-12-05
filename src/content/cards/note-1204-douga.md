@@ -1,0 +1,20 @@
+---
+title: 見た動画3本
+kind: ノート
+date: "2026-12-04"
+tags: [心のヨガ]
+note: くろ丸。ミステリーの動画2本と、グレッグ・ブレイデンの動画1本
+refs:
+  - label: 【感謝】ただ「唱えるだけ」で現実が変わる。小林正観が到達した『ありがとう』の最終奥義…
+    by: くろ丸。ミステリー
+    href: https://www.youtube.com/watch?v=YA_8OTT6FqE
+  - label: 【最強の法則】99%が知らない「感謝」の正体。先に感謝すると未来が確定する“本当の理由”…
+    by: くろ丸。ミステリー
+    href: https://www.youtube.com/watch?v=_8pxhVv_Nhg
+  - label: You Won’t Pray the Same Once You Understand This Lost Instruction
+    by: Gregg Braden
+    href: https://www.youtube.com/watch?v=zLpllVnSTnw
+related: [note-1129-kumamoto, note-1122-lodge, note-2024-heart]
+---
+
+この二つのくろ丸の動画は私が以前から知っているgregg bradenがいつもいっていることとも繋がっているなと思って。

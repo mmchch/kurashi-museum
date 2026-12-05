@@ -1,0 +1,43 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { dateKey, dateLabel } from '../lib';
+// 最近気になることノート
+// kind: ノート のカードを新しい順に並べる。カードを1つ足すだけで増える
+const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
+const titles = new Map(notes.map((n) => [n.id, n.data]));
+const items = await Promise.all(notes.map(async (n) => ({ n, Content: (await render(n)).Content })));
+---
+<Base title="最近気になることノート">
+  <main>
+    <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
+      <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になることノート</h1>
+      <p class="hand" style="margin:0;font-size:22px;line-height:2">感謝すること、それが祈り。<br />自分のためにではなく、<br />他の存在のために祈ること。</p>
+    </div>
+    <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
+      {items.map(({ n, Content }) => {
+        const d = n.data;
+        return (
+          <article id={n.id} class="narrow" style="padding-top:40px;padding-bottom:32px;border-bottom:1px solid var(--line);scroll-margin-top:24px">
+            <p class="label" style="margin:0 0 6px">{dateLabel(d.date)}</p>
+            <h2 class="hand" style="margin:0 0 8px;font-size:24px;line-height:1.5">{d.title}</h2>
+            {d.note && <p style="margin:0 0 16px;font-size:14px;color:var(--sub)">{d.note}</p>}
+            {d.photo && <img src={d.photo} alt={d.alt ?? ''} loading="lazy" style="width:100%;max-width:520px;height:auto;border-radius:4px;display:block;margin:0 0 16px" />}
+            <div class="prose"><Content /></div>
+            {d.refs.length > 0 && (
+              <ul style="margin:16px 0 0;padding-left:1.2em;font-size:14px;line-height:1.8">
+                {d.refs.map((r) => (
+                  <li>{r.href ? <a href={r.href} target="_blank" rel="noopener">{r.label}</a> : r.label}{r.by && <span style="color:var(--mute)">（{r.by}）</span>}</li>
+                ))}
+              </ul>
+            )}
+            {d.related.filter((id) => titles.has(id)).length > 0 && (
+              <p style="margin:16px 0 0;font-size:13px;color:var(--mute)">つながり：{d.related.filter((id) => titles.has(id)).map((id, i) => <>{i > 0 && '　'}<a href={`#${id}`}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>
+            )}
+          </article>
+        );
+      })}
+    </section>
+    <p class="narrow" style="padding:40px 0 88px;font-size:14px;text-align:center"><a href="/kotoba/">ことば・エッセイへ →</a>　<a href="/#museum">博物館の入り口へ →</a></p>
+  </main>
+</Base>
