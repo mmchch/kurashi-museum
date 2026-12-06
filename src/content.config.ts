@@ -59,6 +59,7 @@ const cards = defineCollection({
     page: z.boolean().default(false),            // 「もっと読む」のページを作るか
     more: z.string().optional(),                 // 「もっと読む」で別のカードのページへ飛ばすとき（カードのファイル名）
     related: z.array(z.string()).default([]),    // つながりのあるカード
+    posted: z.string().optional(),               // この記事を書いた（載せた）日
     note: z.string().optional(),                 // 最近気になることノート：何があった日か（短い説明）
     refs: z.array(z.object({ label: z.string(), href: z.string().optional(), by: z.string().optional() })).default([]), // 見た動画・すすめてもらった本など
   }),

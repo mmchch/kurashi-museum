@@ -3,6 +3,7 @@ title: 片岡航也さんのトークライブ＠熊本
 more: kouya-talk-1129
 kind: ノート
 date: "2026-11-29"
+posted: "2026-12-05"
 tags: [心のヨガ]
 refs:
   - label: 『ミュータント・メッセージ』

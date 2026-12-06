@@ -2,6 +2,7 @@
 title: ハートのパワー
 kind: ノート
 date: "2024"
+posted: "2026-12-05"
 tags: [心のヨガ]
 note: 心のヨガのクラスで使ったスライドから
 photo: /images/heart-kotoba-2024.png
