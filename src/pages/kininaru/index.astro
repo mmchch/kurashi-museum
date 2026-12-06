@@ -1,0 +1,43 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { dateKey, dateLabel, plainText } from '../../lib';
+import { KININARU_WORDS } from '../../kininaru';
+// 最近気になることノート（一覧）：表題と出だしの数行だけ。押すと /kininaru/<id>/ で全文
+// kind: ノート のカードを新しい順に並べる。カードを1つ足すだけで増える
+const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
+---
+<Base title="最近気になることノート">
+  <main>
+    <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
+      <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になることノート</h1>
+      <p class="hand" style="margin:0;font-size:22px;line-height:2">{KININARU_WORDS.map((w, i) => <>{i > 0 && <br />}{w}</>)}</p>
+    </div>
+    <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
+      {notes.map((n) => {
+        const d = n.data;
+        const thumb = d.photo ?? d.photos[0]?.src;
+        const text = plainText(n.body ?? '') || d.note || '';
+        return (
+          <a href={`/kininaru/${n.id}/`} id={n.id} class="narrow note-item">
+            {thumb && <img src={thumb} alt="" loading="lazy" />}
+            <span class="note-text">
+              <span class="label" style="display:block;margin:0 0 4px">{dateLabel(d.date)}{d.posted && <span style="margin-left:12px;font-size:11px;letter-spacing:0;color:var(--mute)">{dateLabel(d.posted)} 掲載</span>}</span>
+              <span class="hand" style="display:block;font-size:22px;line-height:1.5;margin:0 0 6px">{d.title}</span>
+              {text && <span class="note-lead">{text}</span>}
+              <span style="display:block;margin-top:8px;font-size:13px;color:var(--accent)">続きを読む →</span>
+            </span>
+          </a>
+        );
+      })}
+    </section>
+    <p class="narrow" style="padding:40px 0 88px;font-size:14px;text-align:center"><a href="/kotoba/">ことば・エッセイへ →</a>　<a href="/#museum">博物館の入り口へ →</a></p>
+  </main>
+</Base>
+<style>
+  .note-item{display:flex;gap:16px;align-items:flex-start;padding-top:28px;padding-bottom:28px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;scroll-margin-top:24px}
+  .note-item img{width:96px;height:96px;object-fit:cover;border-radius:4px;flex:none}
+  .note-text{flex:1;min-width:0}
+  .note-lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.8;color:var(--sub)}
+  .note-item:hover .hand{text-decoration:underline}
+</style>

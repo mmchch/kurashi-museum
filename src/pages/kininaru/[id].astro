@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { dateLabel } from '../../lib';
+// 最近気になることノート：1つのノートの全文
+export async function getStaticPaths() {
+  const notes = await getCollection('cards', (c) => c.data.kind === 'ノート');
+  return notes.map((n) => ({ params: { id: n.id }, props: { n } }));
+}
+const { n } = Astro.props;
+const { Content } = await render(n);
+const d = n.data;
+const all = await getCollection('cards');
+const titles = new Map(all.map((c) => [c.id, c.data]));
+const hrefOf = (id: string) => (titles.get(id)?.kind === 'ノート' ? `/kininaru/${id}/` : `/stories/${id}/`);
+---
+<Base title={d.title}>
+  <article class="narrow" style="padding-top:48px;padding-bottom:56px">
+    <p class="label" style="margin:0 0 6px">{dateLabel(d.date)}{d.posted && <span style="margin-left:12px;font-size:11px;letter-spacing:0;color:var(--mute)">{dateLabel(d.posted)} 掲載</span>}</p>
+    <h1 class="hand" style="margin:0 0 8px;font-size:30px;line-height:1.5">{d.title}</h1>
+    {d.note && <p style="margin:0 0 24px;font-size:14px;color:var(--sub)">{d.note}</p>}
+    {d.photo && <img src={d.photo} alt={d.alt ?? ''} style="width:100%;max-width:560px;height:auto;border-radius:4px;display:block;margin:0 0 24px" />}
+    {d.photos.length > 0 && <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 24px">{d.photos.map((ph) => <a href={ph.src} target="_blank" rel="noopener"><img src={ph.src} alt={ph.alt} loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block" /></a>)}</div>}
+    <div class="prose"><Content /></div>
+    {d.more && titles.has(d.more) && <p style="margin:24px 0 0;font-size:14px"><a href={`/stories/${d.more}/`}>{titles.get(d.more)!.title}のお話 →</a></p>}
+    {d.refs.length > 0 && (
+      <ul style="margin:24px 0 0;padding-left:1.2em;font-size:14px;line-height:1.8">
+        {d.refs.map((r) => (
+          <li>{r.href ? <a href={r.href} target="_blank" rel="noopener">{r.label}</a> : r.label}{r.by && <span style="color:var(--mute)">（{r.by}）</span>}</li>
+        ))}
+      </ul>
+    )}
+    {d.related.filter((id) => titles.has(id)).length > 0 && (
+      <p style="margin:24px 0 0;font-size:13px;color:var(--mute)">つながり：{d.related.filter((id) => titles.has(id)).map((id, i) => <>{i > 0 && '　'}<a href={hrefOf(id)}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>
+    )}
+  </article>
+  <nav class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:32px;padding-bottom:16px;border-top:1px solid var(--line);font-size:14px" aria-label="ページ移動">
+    <a href="/kininaru/" style="color:var(--ink);text-decoration:none">← 最近気になることノートへ</a>
+    <a href="/#museum" style="color:var(--ink);text-decoration:none">博物館の入り口へ</a>
+  </nav>
+</Base>

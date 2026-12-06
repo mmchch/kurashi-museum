@@ -31,7 +31,7 @@ export async function albumPhotos() {
   }
   for (const c of cards) {
     const home = scenes.find((s) => s.data.spots.some((sp) => sp.card === c.id));
-    const href = c.data.kind === 'ノート' ? `/kininaru/#${c.id}` : c.data.page ? `/stories/${c.id}/` : c.data.more ? `/stories/${c.data.more}/` : home ? `/museum/${home.id}/` : '/';
+    const href = c.data.kind === 'ノート' ? `/kininaru/${c.id}/` : c.data.page ? `/stories/${c.id}/` : c.data.more ? `/stories/${c.data.more}/` : home ? `/museum/${home.id}/` : '/';
     if (c.data.photo) list.push({ src: c.data.photo, alt: c.data.alt ?? c.data.title, tags: c.data.tags, href, key: dateKey(c.data.date) });
     for (const p of c.data.photos) list.push({ ...p, tags: c.data.tags, href, key: dateKey(c.data.date) });
   }
@@ -53,3 +53,15 @@ export async function museumItems() {
 // ごはん帖：おすすめ・こだわりの名前 → URL
 export const gohanHref = (kind: 'osusume' | 'kodawari' | 'zairyo', name: string) => `/gohan/${kind}/${encodeURIComponent(name)}/`;
 export const GOHAN_KIND_LABEL = { osusume: 'こんな時におすすめ', kodawari: 'こだわりポイント', zairyo: 'メインの材料' } as const;
+
+// 一覧の出だし用：本文から囲み（aside）・タグ・リンクの記号を取りのぞいた、ふつうの文
+export function plainText(md: string): string {
+  return md
+    .replace(/<aside[\s\S]*?<\/aside>/g, '')
+    .replace(/<br\s*\/?>/g, '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/^#+\s.*$/gm, '')
+    .replace(/\s*\n\s*/g, '')
+    .trim();
+}
