@@ -16,7 +16,7 @@ const full = title ? `${title}｜こういう人間が生息しています。` 
   <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <header class="wrap site-head">
+  <header class="wrap site-head" data-pagefind-ignore="all">
     <a class="site-name" href="/">こういう人間が生息しています。</a>
     <nav class="site-nav" aria-label="サイト内">
       <a href="/#museum">めぐみ博物館</a>
@@ -25,17 +25,18 @@ const full = title ? `${title}｜こういう人間が生息しています。` 
       <a href="/album/">アルバム</a>
       <a href="/#about">About</a>
       <a href="/#visit">一緒に過ごす</a>
+      <a href="/search/" aria-label="サイト内をさがす">🔍 さがす</a>
     </nav>
   </header>
   {greeting && (
-    <div class="wrap greeting">
+    <div class="wrap greeting" data-pagefind-ignore="all">
       <p>こんにちは。自然のめぐみです。<br />55歳。<a href="https://shizen-megumi.pages.dev" target="_blank" rel="noopener">佐賀でヨガと英語の教室</a>をしながら、好きなコト、モノに囲まれて人生をなるだけ楽しみながら生きてます。</p>
       <p>この博物館を開いた理由は、自分のことを知り、自分をもっと愛でるため。<br />私の好きなモノ、コトを覗いてみませんか？</p>
       <p><a href="/#about">このサイトについて →</a></p>
     </div>
   )}
   <slot />
-  <footer class="site-foot">自然のめぐみ・セルフケア by 自然の英語工房</footer>
+  <footer class="site-foot" data-pagefind-ignore="all">自然のめぐみ・セルフケア by 自然の英語工房</footer>
   <!-- Cloudflare Web Analytics（訪問数を見るため。個人は追跡しない） -->
   <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "606733d3febb4b6d817c8fe1f0373a64"}'></script>
 </body>

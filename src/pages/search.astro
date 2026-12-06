@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+// サイト内検索（Pagefind）。npm run build のあとに pagefind がサイト全体の索引を作る
+---
+<Base title="さがす">
+  <main class="narrow" style="padding-top:56px;padding-bottom:88px" data-pagefind-ignore="all">
+    <h1 class="hand" style="margin:0 0 12px;font-size:30px;line-height:1.6">さがす</h1>
+    <p style="margin:0 0 28px;font-size:14px;color:var(--sub)">展示、ことば、エッセイ、ごはん帖、最近気になるの中から、言葉でさがせます。（例：ロッジ、土鍋、サンキ）</p>
+    <div id="search"></div>
+  </main>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const ui = new PagefindUI({
+        element: '#search',
+        showSubResults: false,
+        showImages: true,
+        resetStyles: false,
+        translations: { placeholder: '言葉を入れてください', zero_results: '「[SEARCH_TERM]」は見つかりませんでした', many_results: '[COUNT]件見つかりました', one_result: '1件見つかりました', clear_search: 'けす', load_more: 'もっと見る' },
+      });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+  <style is:global>
+    #search { --pagefind-ui-primary: var(--accent); --pagefind-ui-text: var(--ink); --pagefind-ui-background: transparent; --pagefind-ui-border: var(--line); --pagefind-ui-tag: var(--bg2); --pagefind-ui-font: inherit; --pagefind-ui-image-border-radius: 4px; }
+  </style>
+</Base>

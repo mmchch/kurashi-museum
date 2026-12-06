@@ -26,7 +26,7 @@ const usedIn = d.kind === '道具' ? scenes.filter((s) => s.data.tools.includes(
       <div class="left scene-photo" data-marks style="max-width:500px">
         <img src={d.photo} alt={d.alt ?? ''} style="width:100%;height:auto;border-radius:4px;display:block" />
         {d.marks.map((m, i) => <a class="dot" href={`#${m.to}`} aria-label={`${i + 1}. ${m.label}の説明へ`} style={`left:${m.x}%;top:${m.y}%`}><span aria-hidden="true">{i + 1}</span></a>)}
-        <button class="dots-toggle" type="button" aria-pressed="false">番号をかくす</button>
+        <button data-pagefind-ignore class="dots-toggle" type="button" aria-pressed="false">番号をかくす</button>
       </div>
     )}
     <div class="right">

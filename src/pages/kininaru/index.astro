@@ -13,7 +13,7 @@ const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート'))
       <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になる</h1>
       <p class="hand" style="margin:0;font-size:22px;line-height:2">{KININARU_WORDS.map((w, i) => <>{i > 0 && <br />}{w}</>)}</p>
     </div>
-    <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
+    <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px" data-pagefind-ignore="all">
       {notes.map((n) => {
         const d = n.data;
         const thumb = d.photo ?? d.photos[0]?.src;
