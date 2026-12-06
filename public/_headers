@@ -1,3 +1,6 @@
 /latest.json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
+/kininaru.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
