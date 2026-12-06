@@ -25,6 +25,7 @@ const items = await Promise.all(notes.map(async (n) => ({ n, Content: (await ren
             <h2 class="hand" style="margin:0 0 8px;font-size:24px;line-height:1.5">{d.title}</h2>
             {d.note && <p style="margin:0 0 16px;font-size:14px;color:var(--sub)">{d.note}</p>}
             {d.photo && <img src={d.photo} alt={d.alt ?? ''} loading="lazy" style="width:100%;max-width:520px;height:auto;border-radius:4px;display:block;margin:0 0 16px" />}
+            {d.photos.length > 0 && <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 16px">{d.photos.map((ph) => <a href={ph.src} target="_blank" rel="noopener"><img src={ph.src} alt={ph.alt} loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block" /></a>)}</div>}
             <div class="prose"><Content /></div>
             {d.more && titles.has(d.more) && <p style="margin:16px 0 0;font-size:14px"><a href={`/stories/${d.more}/`}>{titles.get(d.more)!.title}のお話 →</a></p>}
             {d.refs.length > 0 && (
