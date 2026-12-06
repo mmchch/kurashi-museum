@@ -5,7 +5,9 @@ import { dateKey, dateLabel } from '../lib';
 // 最近気になることノート
 // kind: ノート のカードを新しい順に並べる。カードを1つ足すだけで増える
 const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
-const titles = new Map(notes.map((n) => [n.id, n.data]));
+const all = await getCollection('cards');
+const titles = new Map(all.map((n) => [n.id, n.data]));
+const hrefOf = (id: string) => (titles.get(id)?.kind === 'ノート' ? `#${id}` : `/stories/${id}/`);
 const items = await Promise.all(notes.map(async (n) => ({ n, Content: (await render(n)).Content })));
 ---
 <Base title="最近気になることノート">
@@ -24,6 +26,7 @@ const items = await Promise.all(notes.map(async (n) => ({ n, Content: (await ren
             {d.note && <p style="margin:0 0 16px;font-size:14px;color:var(--sub)">{d.note}</p>}
             {d.photo && <img src={d.photo} alt={d.alt ?? ''} loading="lazy" style="width:100%;max-width:520px;height:auto;border-radius:4px;display:block;margin:0 0 16px" />}
             <div class="prose"><Content /></div>
+            {d.more && titles.has(d.more) && <p style="margin:16px 0 0;font-size:14px"><a href={`/stories/${d.more}/`}>{titles.get(d.more)!.title}のお話 →</a></p>}
             {d.refs.length > 0 && (
               <ul style="margin:16px 0 0;padding-left:1.2em;font-size:14px;line-height:1.8">
                 {d.refs.map((r) => (
@@ -32,7 +35,7 @@ const items = await Promise.all(notes.map(async (n) => ({ n, Content: (await ren
               </ul>
             )}
             {d.related.filter((id) => titles.has(id)).length > 0 && (
-              <p style="margin:16px 0 0;font-size:13px;color:var(--mute)">つながり：{d.related.filter((id) => titles.has(id)).map((id, i) => <>{i > 0 && '　'}<a href={`#${id}`}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>
+              <p style="margin:16px 0 0;font-size:13px;color:var(--mute)">つながり：{d.related.filter((id) => titles.has(id)).map((id, i) => <>{i > 0 && '　'}<a href={hrefOf(id)}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>
             )}
           </article>
         );

@@ -14,7 +14,7 @@ refs:
   - label: You Won’t Pray the Same Once You Understand This Lost Instruction
     by: Gregg Braden
     href: https://www.youtube.com/watch?v=zLpllVnSTnw
-related: [note-1129-kumamoto, note-1122-lodge, note-2024-heart]
+related: [kouya-talk-1129, note-1129-kumamoto, note-1122-lodge, note-2024-heart]
 ---
 
 この二つのくろ丸の動画は私が以前から知っているgregg bradenがいつもいっていることとも繋がっているなと思って。
