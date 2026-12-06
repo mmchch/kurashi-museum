@@ -58,4 +58,4 @@ related: [note-1129-kumamoto, note-1204-douga]
 
 航也さん自身が最後に歓喜して泣いたこと。
 
-<p style="margin-top:40px;font-size:14px"><a href="/kininaru/note-1129-kumamoto/">行き帰りの車の中の話（最近気になることノート）→</a><br /><a href="/kininaru/note-1204-douga/">感謝の動画の話（最近気になることノート）→</a></p>
+<p style="margin-top:40px;font-size:14px"><a href="/kininaru/note-1129-kumamoto/">行き帰りの車の中の話（最近気になる）→</a><br /><a href="/kininaru/note-1204-douga/">感謝の動画の話（最近気になる）→</a></p>

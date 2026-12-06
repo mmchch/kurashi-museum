@@ -45,8 +45,8 @@ export const ROOMS: Room[] = [
 export const OTHER_ROOMS: { name: string; href?: string }[] = [
   { name: 'ことば・エッセイ', href: '/kotoba/' },
   { name: 'ごはん帖', href: '/gohan/' },
-  { name: 'セルフケアのことば', href: '/selfcare/' },
-  { name: '最近気になることノート', href: '/kininaru/' },
+  { name: '自分を励ます言葉', href: '/selfcare/' },
+  { name: '最近気になる', href: '/kininaru/' },
   { name: '心のヨガ' },
   { name: '日記' },
   { name: '自伝の話' },

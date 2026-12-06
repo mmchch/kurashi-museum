@@ -7,10 +7,10 @@ import { KININARU_WORDS } from '../../kininaru';
 // kind: ノート のカードを新しい順に並べる。カードを1つ足すだけで増える
 const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
-<Base title="最近気になることノート">
+<Base title="最近気になる">
   <main>
     <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
-      <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になることノート</h1>
+      <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になる</h1>
       <p class="hand" style="margin:0;font-size:22px;line-height:2">{KININARU_WORDS.map((w, i) => <>{i > 0 && <br />}{w}</>)}</p>
     </div>
     <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
