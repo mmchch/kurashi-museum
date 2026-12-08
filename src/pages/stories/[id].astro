@@ -17,6 +17,11 @@ const scenes = await getCollection('scenes');
 const home = scenes.find((s) => s.data.spots.some((sp) => sp.card === card.id));
 const back = home ? `/museum/${home.id}/` : '/#museum';
 // 道具のカード：この道具が活躍したごはん
+// つながりのあるカード
+const all = await getCollection('cards');
+const titles = new Map(all.map((c) => [c.id, c.data]));
+const hrefOf = (id: string) => (titles.get(id)?.kind === 'ノート' ? `/kininaru/${id}/` : `/stories/${id}/`);
+const rel = d.related.filter((id) => titles.has(id));
 const usedIn = d.kind === '道具' ? scenes.filter((s) => s.data.tools.includes(card.id)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date)) : [];
 ---
 <Base title={d.title}>
@@ -39,6 +44,7 @@ const usedIn = d.kind === '道具' ? scenes.filter((s) => s.data.tools.includes(
   <article class="narrow prose" style="padding-bottom:64px">
     <Content components={{ Tip, Sanki }} />
     {usedIn.length > 0 && <section style="margin-top:40px"><h2 class="hand" style="font-size:22px;margin:0 0 16px">この道具が活躍したごはん</h2><GohanGrid items={usedIn} /><p style="margin-top:24px;font-size:14px"><a href="/gohan/">ごはん帖へ →</a></p></section>}
+    {rel.length > 0 && <p style="margin:32px 0 0;font-size:13px;color:var(--mute)">つながり：{rel.map((id, i) => <>{i > 0 && '　'}<a href={hrefOf(id)}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>}
     {d.gallery && d.photos.length > 0 && <div class="story-photos">{d.photos.map((ph) => <img src={ph.src} alt={ph.alt} loading="lazy" />)}</div>}
   </article>
   <nav class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:32px;padding-bottom:16px;border-top:1px solid var(--line);font-size:14px" aria-label="ページ移動">
