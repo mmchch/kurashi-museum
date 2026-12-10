@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
-import { dateLabel, dateKey, gohanHref } from '../../lib';
+import { dateLabel, dateKey, gohanHref, excerpt } from '../../lib';
 export async function getStaticPaths() {
   const scenes = await getCollection('scenes');
   return scenes.map((scene) => ({ params: { id: scene.id }, props: { scene } }));
@@ -21,8 +21,11 @@ const seriesList = d.series.map((name) => ({
   name,
   items: allScenes.filter((s) => s.data.series.includes(name)).sort((a, b) => dateKey(a.data.date) - dateKey(b.data.date)),
 })).filter((x) => x.items.length > 1);
+// シェア用の説明文：本文の出だし。本文がなければ、写真の中の品物の一言
+const firstCard = d.spots[0] ? (await getCollection('cards', (c) => c.id === d.spots[0].card))[0] : undefined;
+const desc = excerpt(scene.body) || firstCard?.data.hitokoto[0] || excerpt(firstCard?.body) || undefined;
 ---
-<Base title={d.title}>
+<Base title={d.title} description={desc} image={d.photo}>
   <main class="wrap split" style="padding-top:40px;padding-bottom:88px">
     <div class="left"><Scene scene={scene} /></div>
     <div class="right">

@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Tip from '../../components/Tip.astro';
 import Sanki from '../../components/Sanki.astro';
-import { dateLabel, dateKey } from '../../lib';
+import { dateLabel, dateKey, excerpt } from '../../lib';
 import GohanGrid from '../../components/GohanGrid.astro';
 export async function getStaticPaths() {
   const cards = await getCollection('cards', (c) => c.data.page);
@@ -24,7 +24,7 @@ const hrefOf = (id: string) => (titles.get(id)?.kind === 'ノート' ? `/kininar
 const rel = d.related.filter((id) => titles.has(id));
 const usedIn = d.kind === '道具' ? scenes.filter((s) => s.data.tools.includes(card.id)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date)) : [];
 ---
-<Base title={d.title}>
+<Base title={d.title} description={excerpt(card.body) || d.hitokoto[0] || undefined} image={d.photo ?? d.photos[0]?.src ?? home?.data.photo}>
   <section class="wrap split" style="padding-top:48px;padding-bottom:56px;align-items:flex-end">
     {d.photo && d.marks.length === 0 && <img class="left" src={d.photo} alt={d.alt ?? ''} style="width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:4px;max-width:500px" />}
     {d.photo && d.marks.length > 0 && (

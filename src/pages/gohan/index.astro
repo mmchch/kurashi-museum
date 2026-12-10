@@ -13,7 +13,7 @@ const tools = await getCollection('cards', (c) => c.data.kind === '道具');
 const recipes = meals.filter((s) => s.data.recipe && s.data.recipe.startsWith('#'));
 const series = uniq(meals.flatMap((s) => s.data.series));
 ---
-<Base title="ごはん帖">
+<Base title="ごはん帖" description="ふだんのランチや夕ごはん、パンやおやつ。レシピ、こだわりの道具、こんな時におすすめ、こだわりポイントからたどれます。">
   <main class="wrap" style="padding-top:48px;padding-bottom:88px">
     <h1 class="hand" style="margin:0 0 8px;font-size:32px">ごはん帖</h1>
     <p style="color:var(--sub);margin:0 0 24px">ふだんのランチや夕ごはん、パンやおやつ。レシピ、こだわりの道具、こんな時におすすめ、こだわりポイントからたどれます。</p>

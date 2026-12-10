@@ -28,7 +28,7 @@ const recent = (await getCollection('scenes', (s) => s.data.recent)).sort((a, b)
 }).slice(0, 4); // お知らせ中の展示が先頭
 const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセイ' && c.data.page)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
-<Base greeting>
+<Base greeting type="website">
   <section class="wrap split" style="padding-top:56px;padding-bottom:72px;align-items:center;gap:48px">
     {hero && <a class="left" href={hero.href} style="max-width:520px"><img src={hero.photo} alt={hero.alt} style="width:100%;height:640px;object-fit:cover;object-position:60% 30%;border-radius:4px" /></a>}
     <div class="right">
