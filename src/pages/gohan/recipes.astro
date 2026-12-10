@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { dateKey, dateLabel } from '../../lib';
 const recipes = (await getCollection('scenes', (s) => s.data.recipe?.startsWith('#'))).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
-<Base title="レシピ集｜ごはん帖">
+<Base title="レシピ集｜ごはん帖" description="ざっくり簡単なレシピばかり。調味料はだいたい目分量です。">
   <main class="wrap" style="padding-top:48px;padding-bottom:88px">
     <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
     <h1 class="hand" style="margin:0 0 8px;font-size:30px">レシピ集</h1>

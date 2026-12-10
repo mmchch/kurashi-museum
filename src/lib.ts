@@ -65,3 +65,9 @@ export function plainText(md: string): string {
     .replace(/\s*\n\s*/g, '')
     .trim();
 }
+
+// シェア用の説明文（OGP）：本文の出だしを、ふつうの文で n 文字まで
+export function excerpt(md: string | undefined, n = 80): string {
+  const s = plainText((md ?? '').replace(/^\s*(?:[-*+]|\d+\.)\s+/gm, ''));
+  return s.length > n ? `${s.slice(0, n)}…` : s;
+}

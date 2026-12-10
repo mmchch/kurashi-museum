@@ -1,8 +1,13 @@
 ---
 import '../styles/global.css';
-interface Props { title?: string; description?: string; greeting?: boolean; }
-const { title, greeting = false, description = 'こういう人間が生息しています。— 暮らしの品々と、その物語。' } = Astro.props;
+import Share from '../components/Share.astro';
+interface Props { title?: string; description?: string; image?: string; type?: 'website' | 'article'; share?: boolean; greeting?: boolean; }
+const { title, image = '/ogp/default.jpg', type = 'article', share = true, greeting = false, description = 'こういう人間が生息しています。— 暮らしの品々と、その物語。' } = Astro.props;
 const full = title ? `${title}｜こういう人間が生息しています。` : 'こういう人間が生息しています。';
+// OGP（SNSでシェアしたときに出る題・説明・写真）。写真はページの写真、なければ /ogp/default.jpg
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+const ogTitle = title ?? 'こういう人間が生息しています。';
 ---
 <!doctype html>
 <html lang="ja">
@@ -11,6 +16,15 @@ const full = title ? `${title}｜こういう人間が生息しています。` 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{full}</title>
   <meta name="description" content={description} />
+  <link rel="canonical" href={pageUrl} />
+  <meta property="og:site_name" content="こういう人間が生息しています。" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={ogTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={pageUrl} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -36,6 +50,7 @@ const full = title ? `${title}｜こういう人間が生息しています。` 
     </div>
   )}
   <slot />
+  {share && <Share url={pageUrl} title={full} />}
   <footer class="site-foot" data-pagefind-ignore="all">自然のめぐみ・セルフケア by 自然の英語工房</footer>
   <!-- Cloudflare Web Analytics（訪問数を見るため。個人は追跡しない） -->
   <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "606733d3febb4b6d817c8fe1f0373a64"}'></script>

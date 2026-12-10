@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dateLabel } from '../../lib';
+import { dateLabel, excerpt } from '../../lib';
 // 最近気になることノート：1つのノートの全文
 export async function getStaticPaths() {
   const notes = await getCollection('cards', (c) => c.data.kind === 'ノート');
@@ -14,7 +14,7 @@ const all = await getCollection('cards');
 const titles = new Map(all.map((c) => [c.id, c.data]));
 const hrefOf = (id: string) => (titles.get(id)?.kind === 'ノート' ? `/kininaru/${id}/` : `/stories/${id}/`);
 ---
-<Base title={d.title}>
+<Base title={d.title} description={excerpt(n.body) || undefined} image={d.photo ?? d.photos[0]?.src}>
   <article class="narrow" style="padding-top:48px;padding-bottom:56px">
     <p class="label" style="margin:0 0 6px">{dateLabel(d.date)}{d.posted && <span style="margin-left:12px;font-size:11px;letter-spacing:0;color:var(--mute)">{dateLabel(d.posted)} 掲載</span>}</p>
     <h1 class="hand" style="margin:0 0 8px;font-size:30px;line-height:1.5">{d.title}</h1>
