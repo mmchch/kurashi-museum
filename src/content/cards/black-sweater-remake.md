@@ -48,3 +48,8 @@ related: [note-1207-aso, jibun-ga-partner]
   <img src="/images/sweater-1206-scarf.jpg" alt="段染めの毛糸で編んだ長方形を首に巻き、黒いカーディガンを着ためぐみ" loading="lazy" style="max-width:420px;width:100%;margin:0" />
   <figcaption style="font-size:14px;color:var(--sub);margin-top:8px">使い道がわからなかった長方形の段染めで作ったもの。こうして首に巻いてもカーディガンに合うなと思って。紐をつけて模様編みに引っ掛ければニットスカーフになると発見。</figcaption>
 </figure>
+
+<figure style="margin:24px 0">
+  <img src="/images/sweater-1206-buttons.jpg" alt="4つの違うボタンをつけた黒いカーディガンを着ためぐみ。縁には段染めの毛糸、頭にはニットのヘアバンド" loading="lazy" style="max-width:420px;width:100%;margin:0" />
+  <figcaption style="font-size:14px;color:var(--sub);margin-top:8px">ボタンをつけたカーディガン。</figcaption>
+</figure>
