@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { dateKey, dateLabel } from '../../lib';
+// 心のヨガの部屋：tags に「心のヨガ」が入ったカードを新しい順に並べる。カードを1つ足すだけで増える
+// 同じ日のお話（何回かに分けたもの）は、ファイル名の順（1, 2, 3…）に並ぶ
+const items = (await getCollection('cards', (c) => c.data.tags.includes('心のヨガ') && (c.data.page || c.data.kind === 'ノート')))
+  .sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date) || a.id.localeCompare(b.id, 'ja', { numeric: true }));
+const href = (c: (typeof items)[number]) => (c.data.kind === 'ノート' ? `/kininaru/${c.id}/` : `/stories/${c.id}/`);
+---
+<Base title="心のヨガ">
+  <main>
+    <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
+      <h1 class="hand" style="margin:0;font-size:30px;line-height:1.6">心のヨガ</h1>
+    </div>
+    <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
+      {items.map((c) => {
+        const d = c.data;
+        const thumb = d.photo ?? d.photos[0]?.src;
+        return (
+          <a href={href(c)} class="narrow kokoro-item">
+            {thumb && <img src={thumb} alt="" loading="lazy" />}
+            <span class="kokoro-text">
+              <span class="label" style="display:block;margin:0 0 4px">{dateLabel(d.date)}・{d.kind}</span>
+              <span class="hand" style="display:block;font-size:22px;line-height:1.5;margin:0 0 6px">{d.title}</span>
+              {(d.hitokoto[0] || d.note) && <span class="kokoro-lead">{d.hitokoto[0] || d.note}</span>}
+            </span>
+          </a>
+        );
+      })}
+    </section>
+    <p class="narrow" style="padding:40px 0 88px;font-size:14px;text-align:center"><a href="/kininaru/">最近気になるへ →</a>　<a href="/#museum">博物館の入り口へ →</a></p>
+  </main>
+</Base>
+<style>
+  .kokoro-item{display:flex;gap:16px;align-items:flex-start;padding-top:28px;padding-bottom:28px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+  .kokoro-item img{width:96px;height:96px;object-fit:cover;border-radius:4px;flex:none}
+  .kokoro-text{flex:1;min-width:0}
+  .kokoro-lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.8;color:var(--sub)}
+  .kokoro-item:hover .hand{text-decoration:underline}
+</style>

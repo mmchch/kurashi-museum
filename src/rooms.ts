@@ -47,7 +47,7 @@ export const OTHER_ROOMS: { name: string; href?: string }[] = [
   { name: 'ごはん帖', href: '/gohan/' },
   { name: '自分を励ます言葉', href: '/selfcare/' },
   { name: '最近気になる', href: '/kininaru/' },
-  { name: '心のヨガ' },
+  { name: '心のヨガ', href: '/kokoro/' },
   { name: '日記' },
   { name: '自伝の話' },
   { name: '年表' },
