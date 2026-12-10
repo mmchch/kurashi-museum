@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（5／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（5／8）
 hitokoto:
   - しがみついている手を緩めていけば、自分は楽になれます。
 page: true
 related: [kutsurogu-4, kutsurogu-6]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（5／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（5／8）</p>
 その時に期待もせずに。何がどう変わるかわからない。<br />
 何でもそうですけれど、期待するから「苦」が生まれるとお釈迦様もおっしゃっています。<br />
 何でもそうです。期待をしてしまうと、苦しむのは自分です。<br />

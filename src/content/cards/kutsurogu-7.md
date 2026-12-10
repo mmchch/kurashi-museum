@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（7／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（7／8）
 hitokoto:
   - 「あげたいからあげました。何も返さなくていい」
 page: true
 related: [kutsurogu-6, kutsurogu-8, beads-earrings]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（7／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（7／8）</p>
 優しい言葉でも何でもそうですけれど、人にあげた。<br />
 あげたら減るのではなくて、回り回って自分の方に戻ってくる。<br />
 すべてはバランスです。自分が出した分戻ってくる。<br />

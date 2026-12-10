@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（6／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（6／8）
 hitokoto:
   - 自分が出すものが、自分が受け取るもの。
 page: true
 related: [kutsurogu-5, kutsurogu-7]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（6／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（6／8）</p>
 私たちは自由になりたいんです。<br />
 英語で「リベレーション（Liberation）」と言いますけれど、「解放」とも言いますけれど、解放されたいんですね。解き放たれたい。<br />
 何から解放されるかというと、自分の凝り固まった考え、観念、思い込み、期待です。

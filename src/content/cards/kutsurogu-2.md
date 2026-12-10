@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（2／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（2／8）
 hitokoto:
   - 人生をかけて自分になるぞ、と今は思っています。
 page: true
 related: [kutsurogu-1, kutsurogu-3, note-2024-heart]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（2／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（2／8）</p>
 <aside class="tip" aria-label="プンジャジのこと">
 <p class="tip-head">プンジャジのこと</p>
 <p>H.W.L.プンジャ（1910〜1997年）。インドの聖者で、「パパジ」とも呼ばれる。ラマナ・マハルシの弟子。</p>

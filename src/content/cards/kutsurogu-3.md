@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（3／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（3／8）
 hitokoto:
   - 寝る前にここに手を当てながら、一日のことを思い出して「ありがとう」と言ったりしています。
 page: true
 related: [kutsurogu-2, kutsurogu-4, note-1204-douga, note-2024-heart]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（3／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（3／8）</p>
 昨日が満月でしたよね。昨日の午後6時30分。<br />
 昨日の双子座の満月だったので、すごい大浄化らしいですね。<br />
 今度、冬至で「風の時代」に突入するすごいワクワクする一大事がやってきていますけれど、その前に、とにかく浄化するということは、自分自身を受け入れる。<br />

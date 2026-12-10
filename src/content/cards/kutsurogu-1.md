@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（1／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（1／8）
 hitokoto:
   - 瞑想とは何かを一言で言うと、「今にくつろいでいる状態」です。
 page: true
 related: [kutsurogu-2]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（1／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（1／8）</p>
 瞑想、いろんな瞑想をここでお伝えしていますけれども、私もいろいろなものを試して、あまり「ガッツリ、瞑想！」という感じでやると、余計に落ち着けなくなってしまうので。<br />
 私としては、いろいろな音を聴いたり、誘導瞑想のような感じでイメージするのが好きです。
 

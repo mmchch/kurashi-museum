@@ -4,14 +4,14 @@ kind: お話
 date: "2020-12-01"
 posted: "2026-12-10"
 tags: [心のヨガ]
-note: 心のヨガのお話「瞑想は「今にくつろぐ」こと」（4／8）
+note: 心のヨガクラスでのお話「瞑想は「今にくつろぐ」こと」（4／8）
 hitokoto:
   - 「あ、ちょっと今、本当の自分とズレてるね」ということがわかるお知らせ
 page: true
 related: [kutsurogu-3, kutsurogu-5, note-2024-heart]
 ---
 
-<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日の心のヨガのお話「瞑想は「今にくつろぐ」こと」（4／8）</p>
+<p style="margin:0 0 32px;font-size:13px;color:var(--mute)">2020年12月1日　<a href="https://shizen-megumi.pages.dev/yoga-class-intro.html" target="_blank" rel="noopener">心のヨガクラス</a>でのお話「瞑想は「今にくつろぐ」こと」（4／8）</p>
 自分に嘘をついていないか、という言い方もしますよね。<br />
 自分の本当の部分に、本当に嘘をつかずに選択しているか。そこにズレがあると、苦しみ、またはストレスが来ます。<br />
 ですから、瞑想で「今にくつろぐ」ということをする。くつろぐという言葉自体がリラックスですよね。ゆったりとしています。緊張がないです。
