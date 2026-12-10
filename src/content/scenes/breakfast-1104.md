@@ -23,6 +23,11 @@ spots:
 
 大好きな夏みかんマーマレードがもうすぐ無くなりそうでツラい😓別の柑橘でマーマレード作らないとね💨
 
+<div style="display:flex;gap:12px;margin:28px 0;max-width:640px">
+  <img src="/images/marmalade-toast-1.jpg" alt="木のテーブルの上、手作りの食パンにのせた、透きとおったマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
+  <img src="/images/marmalade-toast-window.jpg" alt="庭の緑が見える窓辺で、朝日を受けてキラキラ光る、パンにのせたマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
+</div>
+
 奥のピンクのゴザ ランチョンマットは倉敷で迷いに迷って買ったもの。そこまで迷う必要ある⁉️ってほど迷ったな。
 
 手前の青い布のコースターは、数年前に葛の繊維を取って機織りを学んだ時にお世話になった、静岡の大井川のすぐ横の島田市のゲストハウスのオーナーがくれたもの。
