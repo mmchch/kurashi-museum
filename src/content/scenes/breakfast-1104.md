@@ -23,10 +23,13 @@ spots:
 
 大好きな夏みかんマーマレードがもうすぐ無くなりそうでツラい😓別の柑橘でマーマレード作らないとね💨
 
-<div style="display:flex;gap:12px;margin:28px 0;max-width:640px">
+<figure style="margin:28px 0;max-width:640px">
+<div style="display:flex;gap:12px">
   <img src="/images/marmalade-toast-1.jpg" alt="木のテーブルの上、手作りの食パンにのせた、透きとおったマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
   <img src="/images/marmalade-toast-window.jpg" alt="庭の緑が見える窓辺で、朝日を受けてキラキラ光る、パンにのせたマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
 </div>
+  <figcaption style="font-size:14px;color:var(--mute);margin-top:8px">朝日に照らされてキラキラ輝くマーマレード</figcaption>
+</figure>
 
 奥のピンクのゴザ ランチョンマットは倉敷で迷いに迷って買ったもの。そこまで迷う必要ある⁉️ってほど迷ったな。
 
