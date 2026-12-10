@@ -40,4 +40,5 @@ related: [kutsurogu-2, kutsurogu-4, note-1204-douga, note-2024-heart]
 ハートのあたりが凝っているということは、やはり何か無理をしている自分がいるんだな、と私は感じます。<br />
 ですから、ちょっとさすったり、寝る前にここに手を当てながら、一日のことを思い出して「ありがとう」と言ったりしています。
 
-<p style="margin-top:40px;font-size:14px"><a href="/stories/kutsurogu-2/">← 2. Doではなく、Be</a><br /><a href="/stories/kutsurogu-4/">4. 嫌な感じは、お知らせ →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>
+<p style="margin-top:40px;font-size:14px"><a href="/kininaru/note-1204-douga/">感謝が現実を作る（最近気になる）→</a><br /><a href="/kininaru/note-2024-heart/">ハートのパワー（最近気になる）→</a><br /><a href="/album/音とからだ/">音とからだ（アルバム）→</a></p>
+<p style="margin-top:24px;font-size:14px"><a href="/stories/kutsurogu-2/">← 2. Doではなく、Be</a><br /><a href="/stories/kutsurogu-4/">4. 嫌な感じは、お知らせ →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>

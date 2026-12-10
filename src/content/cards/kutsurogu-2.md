@@ -50,4 +50,5 @@ related: [kutsurogu-1, kutsurogu-3, note-2024-heart]
 
 ですから、いろいろなことを試しながら、私も自分をまず好きになり、受け入れ、「こういう自分ももういいじゃないか」ということで、変える必要はない、と。それが「浄化」に繋がります。
 
-<p style="margin-top:40px;font-size:14px"><a href="/stories/kutsurogu-1/">← 1. 瞑想は「今にくつろぐ」こと</a><br /><a href="/stories/kutsurogu-3/">3. ハートのあたりの凝り →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>
+<p style="margin-top:40px;font-size:14px"><a href="/about/">この博物館について →</a></p>
+<p style="margin-top:24px;font-size:14px"><a href="/stories/kutsurogu-1/">← 1. 瞑想は「今にくつろぐ」こと</a><br /><a href="/stories/kutsurogu-3/">3. ハートのあたりの凝り →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>

@@ -32,4 +32,5 @@ related: [kutsurogu-6, kutsurogu-8, beads-earrings]
 先ほども言いましたように、自分が結局自分自身を苦しめているというところですよね。<br />
 自分が何を思い込んでいるか、信じているか。私たちは思い込みで頭の中が忙しい状態になっています。
 
-<p style="margin-top:40px;font-size:14px"><a href="/stories/kutsurogu-6/">← 6. 縛っていたのは、自分だった</a><br /><a href="/stories/kutsurogu-8/">8. 思い込みが現実を作る →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>
+<p style="margin-top:40px;font-size:14px"><a href="/stories/beads-earrings/">ビーズのピアス →</a></p>
+<p style="margin-top:24px;font-size:14px"><a href="/stories/kutsurogu-6/">← 6. 縛っていたのは、自分だった</a><br /><a href="/stories/kutsurogu-8/">8. 思い込みが現実を作る →</a><br /><a href="/kokoro/">心のヨガの部屋へ →</a></p>
