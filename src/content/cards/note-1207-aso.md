@@ -5,7 +5,7 @@ date: "2026-12-07"
 posted: "2026-12-08"
 tags: [旅]
 note: 2026年12月7日〜8日、寄り道だらけの阿蘇への一人旅
-related: [black-sweater-remake, jibun-ga-partner]
+related: [black-sweater-remake, jibun-ga-partner, note-1208-rera]
 ---
 
 12月7日、阿蘇・小国へ車中泊の一人旅。午前中は<a href="/stories/black-sweater-remake/">リメイクカーディガン</a>にボタンをつけて、車中泊の準備をしたりして過ごし、午前11時ごろ、自宅を出発。阿蘇方面へ向かった。
