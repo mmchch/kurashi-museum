@@ -88,7 +88,7 @@ related: [note-1207-aso]
 
 ずっと会えていなかった友達、KYちゃん。先週、1月に佐賀へ来るから連絡するね、とメッセージをもらっていたばかりだった。
 
-そして、以前うちで開いた「宇宙人よっちんのお話会」に来てくれたSちゃん。
+そして、以前うちで開いた<a href="https://shizen-megumi.pages.dev/past_events.html" target="_blank" rel="noopener">「宇宙人よっちんのお話会」</a>に来てくれたSちゃん。
 
 KMちゃんが紹介してくれたHちゃん。
 
