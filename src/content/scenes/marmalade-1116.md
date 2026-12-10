@@ -35,6 +35,11 @@ spots:
 でも、好きすぎて超速で食べてしまってることに今朝気づいた😓イ、イカン！<br />
 ゆっくり味わって食べないとね。もうすぐチビチビ食べてなんとか終わりを先延ばしにしている夏みかんマーマレードが終了するからさ。
 
+<div style="display:flex;gap:12px;margin:28px 0;max-width:640px">
+  <img src="/images/marmalade-toast-1.jpg" alt="木のテーブルの上、手作りの食パンにのせた、透きとおったマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
+  <img src="/images/marmalade-toast-window.jpg" alt="庭の緑が見える窓辺で、朝日を受けてキラキラ光る、パンにのせたマーマレード" loading="lazy" style="width:calc(50% - 6px);border-radius:4px;display:block" />
+</div>
+
 <p style="font-size:14px"><a href="/museum/bread-1004/">手作りの食パン →</a>　<a href="/museum/muffin-1116/">同じ日に焼いた、マーマレード用のイングリッシュマフィン風の丸パン →</a></p>
 
 今回作った巨大柚子マーマレードも1ヶ月くらい置いた方がさらに美味しくなるから、しばらく我慢だな。
