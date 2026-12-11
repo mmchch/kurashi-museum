@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import KokoroYogaCard from '../../components/KokoroYogaCard.astro';
 import { dateKey, dateLabel } from '../../lib';
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
 const kotoba = (await getCollection('cards', (c) => c.data.kind === 'ことば')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
@@ -30,6 +31,7 @@ const link = (id: string) => (sceneIds.has(id) ? `/museum/${id}/` : `/stories/${
         </a>
       ))}
     </section>
+    <KokoroYogaCard />
     <section id="kotoba" style="background:var(--bg2)">
       <p class="label" style="margin:0;padding-top:64px;text-align:center">ことば</p>
       {kotoba.map((k) => (

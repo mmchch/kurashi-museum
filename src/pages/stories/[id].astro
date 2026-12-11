@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import KokoroYogaCard from '../../components/KokoroYogaCard.astro';
 import Tip from '../../components/Tip.astro';
 import Sanki from '../../components/Sanki.astro';
 import { dateLabel, dateKey, excerpt } from '../../lib';
@@ -47,6 +48,7 @@ const usedIn = d.kind === '道具' ? scenes.filter((s) => s.data.tools.includes(
     {rel.length > 0 && <p style="margin:32px 0 0;font-size:13px;color:var(--mute)">つながり：{rel.map((id, i) => <>{i > 0 && '　'}<a href={hrefOf(id)}>{dateLabel(titles.get(id)!.date)} {titles.get(id)!.title}</a></>)}</p>}
     {d.gallery && d.photos.length > 0 && <div class="story-photos">{d.photos.map((ph) => <img src={ph.src} alt={ph.alt} loading="lazy" />)}</div>}
   </article>
+  {(d.tags.includes('心のヨガ') || d.kind === 'エッセイ') && <KokoroYogaCard />}
   <nav class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:32px;padding-bottom:16px;border-top:1px solid var(--line);font-size:14px" aria-label="ページ移動">
     <a href={back} style="color:var(--ink);text-decoration:none">← {home ? '写真にもどる' : '博物館の入り口へ'}</a>
     <a href="/#museum" style="color:var(--ink);text-decoration:none">博物館の入り口へ</a>

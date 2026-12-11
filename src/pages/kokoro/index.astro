@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import KokoroYogaCard from '../../components/KokoroYogaCard.astro';
 import { dateKey, dateLabel } from '../../lib';
 // 心のヨガの部屋：tags に「心のヨガ」が入ったカードを新しい順に並べる。カードを1つ足すだけで増える
 // 同じ日のお話（何回かに分けたもの）は、ファイル名の順（1, 2, 3…）に並ぶ
@@ -12,8 +13,9 @@ const href = (c: (typeof items)[number]) => (c.data.kind === 'ノート' ? `/kin
   <main>
     <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
       <h1 class="hand" style="margin:0;font-size:30px;line-height:1.6">心のヨガ</h1>
-      <p style="margin:24px 0 0;font-size:15px">心のヨガのクラスのお話は、読み物のサイトにまとめています。<br /><a href="https://kokoro-yoga.eigokb.workers.dev/" target="_blank" rel="noopener">心をほぐす・心のヨガ →</a></p>
+      <p style="margin:24px 0 0;font-size:15px">心のヨガのクラスのお話は、読み物のサイトにまとめています。</p>
     </div>
+    <KokoroYogaCard />
     <section style="background:var(--bg2);padding-top:16px;padding-bottom:48px">
       {items.map((c) => {
         const d = c.data;

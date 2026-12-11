@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import KokoroYogaCard from '../components/KokoroYogaCard.astro';
 import Tip from '../components/Tip.astro';
 import { albumPhotos, museumItems, dateKey, dateLabel } from '../lib';
 import { ROOMS, OTHER_ROOMS } from '../rooms';
@@ -123,6 +124,8 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
     )}
     <p style="margin:0;padding-bottom:72px;text-align:center"><a href="/kotoba/">ことば・エッセイをもっと読む →</a></p>
   </section>
+
+  <div style="padding-top:56px"><KokoroYogaCard /></div>
 
   <section id="about" class="wrap" style="padding-top:64px;padding-bottom:64px;border-top:1px solid var(--line)">
     <div class="split" style="gap:48px">
