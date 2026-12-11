@@ -25,6 +25,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/stock-0226/">このカレーを冷蔵・冷凍した話 →</a><br /><a href="/museum/muffin-0226/">この日のデザートのマフィン →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-01-23">2009年1月23日の献立帖にも →</a></p>
+
 <aside class="tip" id="recipe" aria-label="残りカレーで懐かしのカレーうどんの作り方">
   <p class="tip-head">残りカレーで懐かしのカレーうどん</p>
   <p><b>材料</b>：残りのカレー／冷凍うどん／ネギ<br />めんつゆ・お湯</p>

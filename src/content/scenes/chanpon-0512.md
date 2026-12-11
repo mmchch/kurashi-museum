@@ -28,6 +28,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/chanpon-0219/">2月19日の土鍋の汁なしチャンポン →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-01-17">2009年1月17日の献立帖にも →</a></p>
+
 <aside class="tip" id="recipe" aria-label="フライパンひとつで豆乳ちゃんぽん風の作り方">
   <p class="tip-head">フライパンひとつで豆乳ちゃんぽん風</p>
   <p><b>材料</b>：インスタントラーメンの麺／豚肉／キャベツ・モヤシ・人参／生姜<br />豆乳（適当に）・塩・薄口醤油・すりごま・胡麻油</p>

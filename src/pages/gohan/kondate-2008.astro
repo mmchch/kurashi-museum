@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import days from '../../data/kondate-2008.json';
+// 2008〜2009年に Excel でつけていた毎日の献立メモ（本人の言葉のまま）。写真はないので文字だけ
+const LABEL = { lunch: 'ランチ', sweets: 'おやつ', dinner: '夕ごはん', bread: 'パン' } as const;
+const months = new Map<string, typeof days>();
+for (const d of days) { const m = d.d.slice(0, 7); if (!months.has(m)) months.set(m, []); months.get(m)!.push(d); }
+const ym = (m: string) => `${m.slice(0, 4)}年${Number(m.slice(5))}月`;
+const md = (d: string) => `${Number(d.slice(5, 7))}月${Number(d.slice(8))}日`;
+const links = days.flatMap((d) => (d.links ?? []).map((l) => ({ ...l, d: d.d })));
+---
+<Base title="2008〜2009年の献立帖｜ごはん帖" description="2008年10月から2009年7月まで、Excelにつけていた毎日の献立メモ。ほとんど菜食の、あの頃のごはん。">
+  <main class="wrap narrow" style="padding-top:48px;padding-bottom:88px">
+    <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
+    <h1 class="hand" style="margin:0 0 8px;font-size:30px">2008〜2009年の献立帖</h1>
+    <p style="color:var(--sub);margin:0 0 8px">2008年10月から2009年7月まで、Excelにつけていた毎日の献立メモ。写真はないけど、ほとんど菜食の、あの頃のごはんがわかる。メモのままの言葉で。</p>
+    <p style="color:var(--sub);margin:0 0 28px;font-size:13px">★は、小学生低学年以下の子どもに人気だったもの。</p>
+
+    <section class="tip" aria-label="今のごはんとつながる">
+      <p class="tip-head">今のごはんとつながる</p>
+      {links.map((l) => <p><a href={`#d-${l.d}`}>{md(l.d)}</a>（{l.d.slice(0, 4)}年）→ <a href={l.href}>{l.t}</a></p>)}
+    </section>
+
+    {[...months].map(([m, ds], i) => (
+      <details class="kondate-month" open={i === 0}>
+        <summary class="hand">{ym(m)}</summary>
+        {ds.map((d) => (
+          <div class="kondate-day" id={`d-${d.d}`}>
+            <p class="kd-date">{md(d.d)}{d.w && `（${d.w}）`}</p>
+            {(['lunch', 'sweets', 'dinner', 'bread'] as const).filter((k) => d[k].length).map((k) => (
+              <p class="kd-row"><span class="kd-k">{LABEL[k]}</span>{d[k].join('／')}</p>
+            ))}
+            {d.links?.map((l) => <p class="kd-link"><a href={l.href}>→ {l.t}</a></p>)}
+          </div>
+        ))}
+      </details>
+    ))}
+  </main>
+</Base>
+<style>
+  .kondate-month{border-top:1px solid #E5DCD0;padding:10px 0}
+  .kondate-month summary{cursor:pointer;font-size:20px;padding:6px 0}
+  .kondate-day{padding:10px 0 12px;border-bottom:1px dashed #EDE5DA}
+  .kondate-day:target{background:#FBF6EE}
+  .kd-date{margin:0 0 4px;font-size:13px;color:var(--accent);font-weight:700}
+  .kd-row{margin:0 0 2px;font-size:15px;line-height:1.8}
+  .kd-k{display:inline-block;min-width:4.5em;font-size:12px;color:var(--sub)}
+  .kd-link{margin:4px 0 0;font-size:13px}
+</style>

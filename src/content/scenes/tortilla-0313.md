@@ -30,6 +30,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/kokuto-0313/">同じ日に焼いた黒糖パン（このトルティーヤを焼くフライパンのそばで二次発酵） →</a><br /><a href="/museum/salmon-0313/">同じ日の夕食（鮭のソテー） →</a><br /><a href="/museum/tortilla-0315/">このトルティーヤで作った朝ごはん →</a><br /><a href="/museum/potesara-0414/">トルティーヤとポテサラのランチ →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-05-19">2009年5月19日の献立帖にも →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>tortilla</b> ＝ トルティーヤ（スペイン語由来。英語では「トーティーヤ」に近い発音）。</p>

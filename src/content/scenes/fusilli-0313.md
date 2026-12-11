@@ -20,6 +20,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/onepan-0309/">4日前のワンパンのフッジリ →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-04-11">2009年4月11日の献立帖にも →</a></p>
+
 <aside class="tip" id="recipe" aria-label="春菊サラダのドレッシング">
   <p class="tip-head">春菊サラダのドレッシング</p>
   <p><b>材料</b>：柚子胡椒・オリーブオイル・酢・醤油・レモン汁・甘味・すりゴマ（量は適当）</p>

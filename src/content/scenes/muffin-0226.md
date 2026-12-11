@@ -21,6 +21,8 @@ spots:
 
 <p style="font-size:14px"><a href="/museum/soup-0211/">このマフィンを焼いた日（2月11日） →</a><br /><a href="/museum/curryudon-0226/">この日のお昼のカレーうどん →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-02-03">2009年2月3日の献立帖にも →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>nerikomi</b> ＝ 練り込み。色をつけた土を重ねて、切り口に模様を出す焼き物の技法。英語でもそのまま nerikomi と呼ばれる。</p>

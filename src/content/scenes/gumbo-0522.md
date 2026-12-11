@@ -26,6 +26,8 @@ spots:
 今夜も美味しゅうございました♪🙏✨
 <p style="font-size:14px"><a href="/museum/marupan-0429/">いつもの全粒粉の丸パン →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-06-12">2009年6月12日の献立帖にも →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>gumbo</b>（ガンボ）＝ アメリカ南部ルイジアナの煮込み料理。<b>Cajun</b> ＝ ケイジャン。</p>

@@ -23,6 +23,8 @@ spots:
 
 <p style="font-size:14px"><a href="https://note.com/eigokobo/n/nbb7b6fe113fe" target="_blank" rel="noopener">noteの記事「見た目が悲惨なバナナが簡単、美味しく健康的なバナナケーキに変身🕺🏻」 →</a></p>
 
+<p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-04-03">2009年4月3日の献立帖にも →</a></p>
+
 <aside class="tip" id="recipe" aria-label="バナナケーキのレシピ">
   <p class="tip-head">バナナケーキのレシピ（炊飯器でも作れる！）</p>
   <p><b>材料</b>：バナナ 1〜2本／卵 1個／クイックオーツ 50g／小麦粉 50g／BP（ベーキングパウダー）小さじ1／レモン汁 大さじ1（なくても良い）／レーズン ひとつかみ／カシア 小さじ1/2／砂糖 大さじ1〜2／油 大さじ1／塩 少々／シナモン（お好みで。なしでも良い）</p>
