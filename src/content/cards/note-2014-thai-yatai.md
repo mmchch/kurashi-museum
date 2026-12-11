@@ -7,6 +7,7 @@ tags: [旅, 料理]
 note: 2014年12月、料理研修で初めて行ったバンコクの屋台の話（教室の旧ブログより）
 photo: /images/thai-yatai-2014-00.jpg
 alt: 屋台に並ぶ大きな鍋。手前の鍋には魚の煮物
+related: [note-2015-thai-ryouri]
 ---
 
 <p style="font-size:14px;color:var(--sub);margin-top:-8px">魚の煮物。どんな味かは不明・・・魚は菜食ではないので食べなかったけど。</p>
@@ -21,7 +22,7 @@ alt: 屋台に並ぶ大きな鍋。手前の鍋には魚の煮物
 
 あと、よく見かけたのが、屋台のテーブルの下に小さい子供がいて、最初は何？と驚きましたが、親が屋台で働いている間、子供は屋台の下で遊んでいるんですね。もちろん、火を使う屋台の下にはいないと思いますが。子供連れで働く母親をあちこちで見かけました。
 
-タイは雨期があるそうですが、雨期でももちろん屋台はやっているんでしょうね。気になるな〜。今回のタイでのメイン目的、料理研修のお話＆写真はまた後ほど〜。
+タイは雨期があるそうですが、雨期でももちろん屋台はやっているんでしょうね。気になるな〜。今回のタイでのメイン目的、<a href="/kininaru/note-2015-thai-ryouri/">料理研修のお話＆写真</a>はまた後ほど〜。
 
 ## 説明付き写真集
 
@@ -51,3 +52,10 @@ alt: 屋台に並ぶ大きな鍋。手前の鍋には魚の煮物
 <figure><a href="/images/thai-yatai-2014-23.jpg" target="_blank" rel="noopener"><img src="/images/thai-yatai-2014-23.jpg" alt="すり鉢で材料を潰すおじさん" loading="lazy" style="margin:0;width:100%;aspect-ratio:3/4;object-fit:cover" /></a><figcaption>タイのすり鉢で野菜やハーブを潰しているおばちゃん。タイ料理はすり鉢で材料をガンガン潰して使うことが多い。美味しそうだったけど、ナンプラーとカニ入りでパス。</figcaption></figure>
 <figure><a href="/images/thai-yatai-2014-24.jpg" target="_blank" rel="noopener"><img src="/images/thai-yatai-2014-24.jpg" alt="すり鉢で作ったサラダ" loading="lazy" style="margin:0;width:100%;aspect-ratio:3/4;object-fit:cover" /></a><figcaption>タイのすり鉢で野菜やハーブを潰しているおばちゃん。美味しそうだったけど、ナンプラーとカニ入りでパス。写真だけ。</figcaption></figure>
 </div>
+
+<aside class="tip" aria-label="写真の果物のこと">
+<p class="tip-head">写真の果物のこと</p>
+<p><b>「これは一体なんでしょう？」</b>：ランブータン。ライチと同じムクロジ科の果物で、名前はマレー語の「毛（rambut）」から。</p>
+<p><b>「ガク」</b>：ガック。ウリ科のつる植物の実で、和名はナンバンカラスウリ。タイ語では「ファックカーオ」（看板の「น้ำฟักข้าว」はファックカーオのジュース）。赤い色はβカロテンとリコピンによるもの。</p>
+<p><b>「タイのりんご」</b>：ローズアップル。フトモモ科の果物で、タイ語では「チョンプー（ชมพู่）」。釣り鐘のような形をしている。</p>
+</aside>
