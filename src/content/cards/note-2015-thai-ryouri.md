@@ -62,7 +62,7 @@ related: [note-2014-thai-yatai]
 
 ## この料理スクールについて
 
-この料理スクールは１日コースが一番人気みたいですね。私たちは３日間コースを受講しました。クラスは全て英語です。<a href="https://www.maykaidee.com" target="_blank" rel="noopener">May Kaidee's Cooking School in Bangkok</a>
+この料理スクールは１日コースが一番人気みたいですね。私は３日間コースを受講しました。クラスは全て英語です。<a href="https://www.maykaidee.com" target="_blank" rel="noopener">May Kaidee's Cooking School in Bangkok</a>
 
 料理スクールだけでなく、完全菜食ベジのレストランも併設されていて、観光客でごった返す賑やかなカオサン通りからも近く、人気です。
 
