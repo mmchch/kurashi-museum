@@ -35,6 +35,8 @@ const ogTitle = title ?? 'こういう人間が生息しています。';
 <body>
   <header class="wrap site-head" data-pagefind-ignore="all">
     <a class="site-name" href="/" style="display:inline-flex;align-items:center;gap:10px"><img src="/logo.png" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;flex-shrink:0" />こういう人間が生息しています。</a>
+    <details class="site-menu">
+    <summary aria-label="メニュー"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="mlabel">メニュー</span></summary>
     <nav class="site-nav" aria-label="サイト内">
       <a href="/#museum">めぐみ博物館</a>
       <a href="/kotoba/">ことば・エッセイ</a>
@@ -44,6 +46,7 @@ const ogTitle = title ?? 'こういう人間が生息しています。';
       <a href="/#visit">一緒に過ごす</a>
       <a href="/search/" aria-label="サイト内をさがす">🔍 さがす</a>
     </nav>
+    </details>
   </header>
   {greeting && (
     <div class="wrap greeting" data-pagefind-ignore="all">
@@ -53,6 +56,10 @@ const ogTitle = title ?? 'こういう人間が生息しています。';
     </div>
   )}
   <slot />
+  <script is:inline>
+    // メニューの外を押したら閉じる
+    document.addEventListener('click',function(e){var m=document.querySelector('.site-menu');if(m&&m.open&&!m.contains(e.target))m.open=false;});
+  </script>
   {share && <Share url={pageUrl} title={full} />}
   <footer class="site-foot" data-pagefind-ignore="all">自然のめぐみ・セルフケア by 自然の英語工房</footer>
   <!-- Cloudflare Web Analytics（訪問数を見るため。個人は追跡しない） -->
