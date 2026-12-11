@@ -197,3 +197,4 @@ a.dot{text-decoration:none}
 .notice-box p{margin:0 0 6px}
 .notice-box .nb-title{font-weight:700;font-size:15px}
 @media (max-width:480px){.site-head{gap:8px}.site-name{font-size:16px;white-space:nowrap;gap:8px!important}.site-name img{width:32px!important;height:32px!important}.site-menu summary{padding:8px 0}}
+.pop .pop-link{display:block;margin:4px 0 8px;font-size:14px}
