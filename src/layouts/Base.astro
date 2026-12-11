@@ -48,6 +48,9 @@ const ogTitle = title ?? 'こういう人間が生息しています。';
     </nav>
     </details>
   </header>
+  <script is:inline>
+    (function(){var h=document.querySelector('.site-head');function f(){h.classList.toggle('scrolled',window.scrollY>4)}f();window.addEventListener('scroll',f,{passive:true});var m=document.querySelector('.site-menu');if(m)m.addEventListener('click',function(e){if(e.target.closest('a'))m.open=false;});})();
+  </script>
   {greeting && (
     <div class="wrap greeting" data-pagefind-ignore="all">
       <p>こんにちは。自然のめぐみです。<br />55歳。<a href="https://shizen-megumi.pages.dev" target="_blank" rel="noopener">佐賀でヨガと英語の教室</a>をしながら、好きなコト、モノに囲まれて人生をなるだけ楽しみながら生きてます。</p>
