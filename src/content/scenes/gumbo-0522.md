@@ -26,10 +26,15 @@ spots:
 今夜も美味しゅうございました♪🙏✨
 <p style="font-size:14px"><a href="/museum/marupan-0429/">いつもの全粒粉の丸パン →</a></p>
 
+<div class="extra-photos" id="cajun-usa">
+  <figure><img src="/images/cajun-usa-1.jpg" alt="白い器のスープ。ザリガニとエビ、ピーマン、ごはん、パセリ" loading="lazy" /><figcaption>アメリカで私が撮ったケイジャン料理。ザリガニなんだよね。</figcaption></figure>
+  <figure><img src="/images/cajun-usa-2.jpg" alt="スパイスをまぶして焼いた魚とごはんに、ザリガニのオレンジ色のソース" loading="lazy" /></figure>
+</div>
+
 <p style="font-size:14px"><a href="/gohan/kondate-2008/#d-2009-06-12">2009年6月12日の献立帖にも →</a></p>
 
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>gumbo</b>（ガンボ）＝ アメリカ南部ルイジアナの煮込み料理。<b>Cajun</b> ＝ ケイジャン。</p>
-  <p class="tip-sub"><b>okra</b> ＝ オクラ。英語でもほぼ同じ。</p>
+  <p class="tip-sub"><b>okra</b> ＝ オクラ。英語でもほぼ同じ。<b>crawfish</b>（クローフィッシュ）＝ ザリガニ。ケイジャン料理の定番。</p>
 </aside>
