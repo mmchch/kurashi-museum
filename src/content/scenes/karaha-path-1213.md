@@ -34,3 +34,6 @@ spots:
 庭を眺めながらの朝食もしあわせ❤️
 
 <p class="kata">しあわせが、どんどん増えていくしあわせ❤️</p>
+
+<p><a href="/museum/garden-0624/">← 6月、雨続きで潤った教室の中庭</a></p>
+<p><a href="https://kokoro-yoga.eigokb.workers.dev/jikkyo/2026-12-10/">心のヨガサイト「実況」：小道を40cm延ばした日 →</a></p>
