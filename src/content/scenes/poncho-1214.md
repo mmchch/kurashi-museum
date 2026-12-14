@@ -47,6 +47,8 @@ spots:
 昨日のマルシェでヨガ指導する際に着て行ったもの。<br />
 スカートの下にヨガのレギンスと、シャツもヨガ指導用を着て行き、クラス前にさっと全てを脱ぎ捨てれば、更衣室がなくてもヨガの格好になれるという✌️
 
+<p style="font-size:14px"><a href="/stories/black-sweater-remake/">このポンチョができた翌日に、夢中になった黒いセーターのリメイク →</a></p>
+
 <aside class="tip" aria-label="English TIP">
   <p class="tip-head">English TIP</p>
   <p><b>poncho</b>（ポンチョ）＝ 頭からかぶる、袖のない羽織りもの。もとは南米の言葉。<b>cape</b>（ケープ）＝ 肩をおおう短いマント。</p>
