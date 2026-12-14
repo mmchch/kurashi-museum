@@ -1,0 +1,12 @@
+---
+// 日付 ・ タグ の行。アルバムがあるタグは、そのアルバムへのリンクにする
+import { ALBUM_TAGS, dateLabel } from '../lib';
+const { date, tags = [] } = Astro.props as { date?: string; tags?: string[] };
+const items = [
+  ...(date ? [{ text: dateLabel(date) }] : []),
+  ...tags.map((t) => ({ text: t, href: ALBUM_TAGS.includes(t) ? `/album/${t}/` : undefined })),
+];
+---
+<p class="label">{items.map((it, i) => (
+  <>{i > 0 && ' ・ '}{it.href ? <a href={it.href} style="color:inherit">{it.text}</a> : it.text}</>
+))}</p>

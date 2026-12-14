@@ -1,4 +1,5 @@
 ---
+import TagLine from '../../components/TagLine.astro';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
@@ -29,7 +30,7 @@ const desc = excerpt(scene.body) || firstCard?.data.hitokoto[0] || excerpt(first
   <main class="wrap split" style="padding-top:40px;padding-bottom:88px">
     <div class="left"><Scene scene={scene} /></div>
     <div class="right">
-      <p class="label">{[dateLabel(d.date), ...d.tags].join(' ・ ')}</p>
+      <TagLine date={d.date} tags={d.tags} />
       <h1 class="hand" style="margin:0 0 28px;font-size:32px;line-height:1.5">{d.title}</h1>
       {notice && notice.detail.length === 0 && <p class="notice"><a href={notice.href} target={notice.href.startsWith("http") ? "_blank" : undefined} rel="noopener">📣 {notice.text}</a></p>}
       {notice && notice.detail.length > 0 && (
