@@ -7,7 +7,7 @@ const full = title ? `${title}｜こういう人間が生息しています。` 
 // OGP（SNSでシェアしたときに出る題・説明・写真）。写真はページの写真、なければ /ogp/default.jpg
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 // Google Search Console の確認用コード（メタタグの content の中身）。空のあいだは何も出ない
-const GOOGLE_VERIFY = '';
+const GOOGLE_VERIFY = 'K5QAJuEhnzZjssw1FeQgOL_Azph225lrGbqY3Dcswmg';
 const ogImage = new URL(image, Astro.site).href;
 const ogTitle = title ?? 'こういう人間が生息しています。';
 ---
