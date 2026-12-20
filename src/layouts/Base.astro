@@ -6,6 +6,8 @@ const { title, image = '/ogp/default.jpg', type = 'article', share = true, greet
 const full = title ? `${title}｜こういう人間が生息しています。` : 'こういう人間が生息しています。';
 // OGP（SNSでシェアしたときに出る題・説明・写真）。写真はページの写真、なければ /ogp/default.jpg
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+// Google Search Console の確認用コード（メタタグの content の中身）。空のあいだは何も出ない
+const GOOGLE_VERIFY = '';
 const ogImage = new URL(image, Astro.site).href;
 const ogTitle = title ?? 'こういう人間が生息しています。';
 ---
@@ -17,6 +19,8 @@ const ogTitle = title ?? 'こういう人間が生息しています。';
   <title>{full}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={pageUrl} />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  {GOOGLE_VERIFY && <meta name="google-site-verification" content={GOOGLE_VERIFY} />}
   <meta property="og:site_name" content="こういう人間が生息しています。｜めぐみ博物館" />
   <meta property="og:locale" content="ja_JP" />
   <meta property="og:type" content={type} />
