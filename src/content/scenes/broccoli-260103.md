@@ -1,5 +1,6 @@
 ---
 title: 今日の教訓、ブロッコリーは圧力鍋で蒸してはダメッ
+dish: "ブロッコリーのクリームスープ"
 date: "2026-01-03"
 tags: [料理]
 photo: /images/broccoli-260103.jpg

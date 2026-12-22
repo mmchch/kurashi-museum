@@ -1,5 +1,6 @@
 ---
 title: "久々のチャンポン"
+dish: "汁なしチャンポン"
 date: "2026-02-19"
 tags: [料理]
 photo: /images/chanpon-0219.jpg

@@ -1,5 +1,6 @@
 ---
 title: 全粒粉と豆乳の丸パン
+dish: "全粒粉の丸パン"
 date: "2026-04-29"
 tags: [料理, 手作り, パン]
 photo: /images/marupan-0429.jpg

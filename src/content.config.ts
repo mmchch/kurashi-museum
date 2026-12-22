@@ -7,6 +7,8 @@ const scenes = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/scenes' }),
   schema: z.object({
     title: z.string(),
+    dish: z.string().optional(),        // ごはん帖の一覧に出す短い料理名（なければ title）
+    recipeName: z.string().optional(),  // レシピ集に出す名前（写真の料理とレシピがちがうときだけ。なければ dish）
     date: z.string(),                 // 2026-11-05 または 1995年ごろ など
     tags: z.array(z.string()).default([]),
     series: z.union([z.string(), z.array(z.string())]).optional()

@@ -1,5 +1,6 @@
 ---
 title: "倒れかかったピーマンの株"
+dish: "庭のピーマン"
 date: "2026-11-24"
 tags: [庭, 料理]
 photo: /images/piman-1124.jpg

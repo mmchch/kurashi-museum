@@ -1,5 +1,6 @@
 ---
 title: "映えないけど、トルティーヤ"
+dish: "トルティーヤ"
 date: "2026-03-13"
 tags: [料理, 手作り, パン]
 photo: /images/tortilla-0313-1.jpg

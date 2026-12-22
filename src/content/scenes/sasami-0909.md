@@ -1,5 +1,6 @@
 ---
 title: ブロッコリーとササミの冷凍ストック
+dish: "ブロッコリーとササミ"
 date: "2026-09-09"
 tags: [料理]
 photo: /images/sasami-0909.jpg

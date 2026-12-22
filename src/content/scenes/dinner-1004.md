@@ -1,5 +1,6 @@
 ---
 title: 東京から帰って来た夜の夕食
+dish: "ピーマンと鯖缶の味噌炒め"
 date: "2026-10-04"
 tags: [料理]
 photo: /images/dinner-1004.jpg

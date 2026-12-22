@@ -1,5 +1,6 @@
 ---
 title: 食パンも無事焼き上がった〜
+dish: "食パン"
 date: "2026-10-04"
 tags: [料理, 手作り, パン]
 photo: /images/bread-1004-1.jpg

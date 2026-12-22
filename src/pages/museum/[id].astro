@@ -3,7 +3,7 @@ import TagLine from '../../components/TagLine.astro';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Scene from '../../components/Scene.astro';
-import { dateLabel, dateKey, gohanHref, excerpt, trail } from '../../lib';
+import { dateLabel, dateKey, dishName, gohanHref, excerpt, trail } from '../../lib';
 export async function getStaticPaths() {
   const scenes = await getCollection('scenes');
   return scenes.map((scene) => ({ params: { id: scene.id }, props: { scene } }));
@@ -26,7 +26,7 @@ const seriesList = d.series.map((name) => ({
 const firstCard = d.spots[0] ? (await getCollection('cards', (c) => c.id === d.spots[0].card))[0] : undefined;
 const desc = excerpt(scene.body) || firstCard?.data.hitokoto[0] || excerpt(firstCard?.body) || undefined;
 ---
-<Base crumbs={[...trail(d.tags), { label: d.title }]} title={d.title} description={desc} image={d.photo}>
+<Base crumbs={[...trail(d.tags), { label: dishName(scene) }]} title={d.title} description={desc} image={d.photo}>
   <main class="wrap split" style="padding-top:40px;padding-bottom:88px">
     <div class="left"><Scene scene={scene} /></div>
     <div class="right">
@@ -76,7 +76,7 @@ const desc = excerpt(scene.body) || firstCard?.data.hitokoto[0] || excerpt(first
                 <a href={`/museum/${s.id}/`} aria-current={s.id === scene.id ? 'page' : undefined} style={`display:block;text-decoration:none;color:var(--ink);${s.id === scene.id ? 'opacity:.55' : ''}`}>
                   <img src={s.data.photo} alt={s.data.alt} loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block" />
                   <span style="display:block;font-size:12px;color:var(--sub);margin-top:6px">{dateLabel(s.data.date)}</span>
-                  <span style="display:block;font-size:13px;line-height:1.5">{s.data.title}</span>
+                  <span style="display:block;font-size:13px;line-height:1.5">{dishName(s)}</span>
                 </a>
               </li>
             ))}
