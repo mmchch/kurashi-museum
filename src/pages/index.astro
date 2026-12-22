@@ -18,7 +18,7 @@ const rooms = ROOMS.map((r) => ({
     count: allCards.filter((c) => c.data.tags.includes(s.tag)).length,
     photo: s.photo ?? allPhotos.find((p) => p.tags.includes(s.tag))?.src,
     href: s.href ?? `/album/${s.tag}/`,
-  })),
+  })).filter((s) => s.count > 0), // お話がまだ0の小部屋は出さない
 }));
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
 const todayStr = new Date().toISOString().slice(0, 10);
@@ -77,10 +77,8 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
             <h3 class="hand">{r.name}の部屋</h3>
             <p>小部屋を選んでね。</p>
             <div class="subs">
-              {r.subs.map((s) => s.count > 0 ? (
+              {r.subs.map((s) => (
                 <a class="sub" href={s.href}>{s.photo && <img src={s.photo} alt="" loading="lazy" />}<span><b>{s.name}</b><i>{s.count}のお話</i></span></a>
-              ) : (
-                <div class="sub soon"><div class="ph">そのうち</div><span><b>{s.name}</b><i>準備中</i></span></div>
               ))}
             </div>
             <button class="room-close" type="button">閉じる</button>

@@ -3,7 +3,7 @@
 // ・部屋や小部屋を足すときは、ここに1行足すだけ
 // ・photo を書かなければ、そのタグのいちばん新しい写真が自動で出る
 // ・href を書くと、アルバム以外のページへ飛ぶ（例：料理 → ごはん帖）
-// ・お話がまだ0の小部屋は「そのうち」と表示される
+// ・お話がまだ0の小部屋は表示されない（お話が1つ載ると自動で出る）
 export type Sub = { name: string; tag: string; photo?: string; href?: string };
 export type Room = { id: string; name: string; photo: string; subs: Sub[] };
 
