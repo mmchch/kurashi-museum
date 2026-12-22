@@ -18,7 +18,8 @@ const songs = (await getCollection('cards', (c) => c.data.kind === '曲')).sort(
     </div>
     {songs.map((s) => (
       <section id={s.id} style="margin:0 0 56px">
-        <YouTube id={s.data.youtube!} title={`オリジナル曲「${s.data.title}」`} />
+        {s.data.youtube && <YouTube id={s.data.youtube} title={`オリジナル曲「${s.data.title}」`} />}
+        {s.data.audio && <audio controls preload="none" src={s.data.audio} aria-label={`オリジナル曲「${s.data.title}」`} style="display:block;width:100%" />}
         <h2 class="hand" style="margin:14px 0 0;font-size:22px">{s.data.title}</h2>
         {s.data.date && <p style="margin:0;font-size:13px;color:var(--mute)">{dateLabel(s.data.date)}</p>}
         {s.data.hitokoto.map((l) => <p style="margin:8px 0 0">{l}</p>)}
