@@ -42,6 +42,16 @@ Amazonで買ったパッタイのペースト、米の麺、冷凍シーフー�
 寒い日本を逃れてタイに行っちゃおうかな？<br />
 もうすぐパスポートも出来上がるはずだし・・・食べ物のために？
 
+<aside class="tip" aria-label="福岡からタイへの便のこと">
+  <p class="tip-head">福岡からタイへの便のこと</p>
+  <p>タイ国際航空が、2027年2月2日〜3月27日の火・木・土・日に、福岡〜バンコクの便を増やす予定（当局の認可が条件で、変わることもあります）。</p>
+  <p class="tip-sub">出典：<a href="https://www.thaiairways.com/ja-jp/content/news-and-announcements/2026-tg681/" target="_blank" rel="noopener">タイ国際航空のお知らせ</a>（2026年12月に確認）</p>
+</aside>
+
+<p style="font-size:14px"><a href="/kininaru/note-2014-thai-yatai/">タイの屋台フード（2014年） →</a></p>
+
+<p style="font-size:14px"><a href="/kininaru/note-2015-thai-ryouri/">バンコクでタイの菜食料理を学ぶ（2014年） →</a></p>
+
 <aside class="tip" id="recipe" aria-label="パッタイの作り方">
   <p class="tip-head">パッタイ</p>
   <p><b>材料</b>：パッタイのペースト（市販）／米の麺／冷凍シーフード／鶏もも／卵／キャベツ・ネギ・もやし</p>
