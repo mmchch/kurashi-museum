@@ -89,10 +89,9 @@ const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセ�
       ))}
     </div>
     <div class="later" id="other-rooms">
-      <h2 class="hand" style="margin:0 0 4px;font-size:22px">ほかの部屋</h2>
-      <p style="margin:0 0 14px;font-size:14px;color:var(--sub)">点線の部屋は、これから増えていく予定のもの。</p>
+      <h2 class="hand" style="margin:0 0 14px;font-size:22px">ほかの部屋</h2>
       <div class="later-chips">
-        {OTHER_ROOMS.map((o) => o.href ? <a href={o.href}>{o.name}</a> : <span>{o.name}<em>準備中</em></span>)}
+        {OTHER_ROOMS.filter((o) => o.href).map((o) => <a href={o.href}>{o.name}</a>)}
       </div>
       <p style="margin:20px 0 0;font-size:14px"><a href="/album/">写真をぜんぶ見る（アルバム）→</a></p>
     </div>

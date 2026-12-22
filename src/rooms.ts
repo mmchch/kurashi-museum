@@ -41,7 +41,7 @@ export const ROOMS: Room[] = [
   },
 ];
 
-// 「ほかの部屋」：準備中のものは href なし
+// 「ほかの部屋」：準備中のものは href なし（トップには出ない。href を書くと出る）
 export const OTHER_ROOMS: { name: string; href?: string }[] = [
   { name: 'ことば・エッセイ', href: '/kotoba/' },
   { name: 'ごはん帖', href: '/gohan/' },
