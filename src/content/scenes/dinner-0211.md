@@ -1,5 +1,6 @@
 ---
 title: "夜ご飯もスーパー楽勝で"
+dish: "豚コマと野菜のレンジ蒸し"
 date: "2026-02-11"
 tags: [料理, 庭]
 photo: /images/dinner-0211.jpg

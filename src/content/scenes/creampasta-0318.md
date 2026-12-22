@@ -1,5 +1,6 @@
 ---
 title: またもや、ほうれん草のクリームパスタ
+dish: "ほうれん草のクリームパスタ"
 date: "2026-03-18"
 tags: [料理]
 photo: /images/creampasta-0318.jpg

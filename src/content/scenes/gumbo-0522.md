@@ -1,5 +1,6 @@
 ---
 title: "今夜はガンボ"
+dish: "ガンボ"
 date: "2026-05-22"
 tags: [料理]
 tools: [tool-staub]

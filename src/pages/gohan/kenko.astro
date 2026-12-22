@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dateKey, dateLabel, gohanHref, GOHAN } from '../../lib';
+import { dateKey, dateLabel, dishName, gohanHref, GOHAN } from '../../lib';
 const scenes = (await getCollection('scenes', (s) => s.data.kenko.length > 0)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
 <Base crumbs={[...GOHAN, { label: 'からだのこと' }]} title="からだのこと｜ごはん帖">
@@ -14,7 +14,7 @@ const scenes = (await getCollection('scenes', (s) => s.data.kenko.length > 0)).s
           <a href={`/museum/${s.id}/`}><img src={s.data.photo} alt={s.data.alt} loading="lazy" /></a>
           <div>
             <p class="q">{t}</p>
-            <p class="m"><a href={`/museum/${s.id}/`}>{dateLabel(s.data.date)}「{s.data.title}」→</a>{s.data.kodawari.map((n) => <a class="chip sm" style="margin-left:8px" href={gohanHref('kodawari', n)}>{n}</a>)}</p>
+            <p class="m"><a href={`/museum/${s.id}/`}>{dateLabel(s.data.date)}「{dishName(s)}」→</a>{s.data.kodawari.map((n) => <a class="chip sm" style="margin-left:8px" href={gohanHref('kodawari', n)}>{n}</a>)}</p>
           </div>
         </li>
       )))}

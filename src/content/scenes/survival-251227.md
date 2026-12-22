@@ -1,5 +1,6 @@
 ---
 title: 今日のサバイバルメシ
+dish: "手羽元のトマトバジル煮"
 date: "2025-12-27"
 tags: [料理, 庭]
 photo: /images/survival-251227-1.jpg

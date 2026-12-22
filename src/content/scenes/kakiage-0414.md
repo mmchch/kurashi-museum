@@ -1,5 +1,6 @@
 ---
 title: "かき揚げと唐揚げの合いの子"
+dish: "かき揚げ唐揚げ"
 date: "2026-04-14"
 tags: [料理]
 tools: [tool-donabe]

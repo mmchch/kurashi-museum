@@ -1,5 +1,6 @@
 ---
 title: 今夜のサバイバル飯はレバニラ炒めだいッ
+dish: "レバニラ炒め"
 date: "2025-12-30"
 tags: [料理]
 photo: /images/rebanira-251230.jpg

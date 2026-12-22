@@ -1,5 +1,6 @@
 ---
 title: "ワンパンでシンプルパスタ"
+dish: "ワンパンパスタ"
 date: "2026-03-09"
 tags: [料理]
 photo: /images/onepan-0309.jpg

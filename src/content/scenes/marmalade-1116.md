@@ -1,5 +1,6 @@
 ---
 title: 巨大柚子のマーマレード
+dish: "柚子マーマレード"
 date: "2026-11-16"
 tags: [料理, 手作り]
 photo: /images/marmalade-1116-1.jpg

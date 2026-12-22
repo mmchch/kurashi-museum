@@ -1,5 +1,6 @@
 ---
 title: いつか焼いたちぎりパン
+dish: "ちぎりパン"
 date: "2026-04-29"
 tags: [料理, 手作り, パン]
 photo: /images/chigiri-0429.jpg

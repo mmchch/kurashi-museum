@@ -52,6 +52,10 @@ export async function museumItems() {
 
 // ごはん帖：おすすめ・こだわりの名前 → URL
 export const gohanHref = (kind: 'osusume' | 'kodawari' | 'zairyo', name: string) => `/gohan/${kind}/${encodeURIComponent(name)}/`;
+// ごはん帖の一覧に出す短い料理名（展示のページの題は title のまま）
+type Meal = { data: { title: string; dish?: string; recipeName?: string } };
+export const dishName = (s: Meal) => s.data.dish ?? s.data.title;
+export const recipeName = (s: Meal) => s.data.recipeName ?? dishName(s);
 export const GOHAN_KIND_LABEL = { osusume: 'こんな時におすすめ', kodawari: 'こだわりポイント', zairyo: 'メインの材料' } as const;
 
 // 一覧の出だし用：本文から囲み（aside）・タグ・リンクの記号を取りのぞいた、ふつうの文

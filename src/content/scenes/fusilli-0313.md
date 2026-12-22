@@ -1,5 +1,7 @@
 ---
 title: "夜ご飯はフッジリ"
+dish: "フッジリのスープパスタ"
+recipeName: "春菊サラダのドレッシング"
 date: "2026-03-13"
 tags: [料理]
 photo: /images/fusilli-0313.jpg

@@ -1,5 +1,6 @@
 ---
 title: "今夜はゴボウ天うどん"
+dish: "ゴボウ天うどん"
 date: "2026-04-06"
 tags: [料理]
 tools: [tool-donabe]
