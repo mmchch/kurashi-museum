@@ -2,14 +2,12 @@
 // オリジナル曲の部屋：kind: 曲 のカード（song-01, song-02 …）を足すだけで、作った順に並ぶ
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Crumbs from '../../components/Crumbs.astro';
 import YouTube from '../../components/YouTube.astro';
-import { dateLabel } from '../../lib';
+import { dateLabel, OTHER } from '../../lib';
 const songs = (await getCollection('cards', (c) => c.data.kind === '曲')).sort((a, b) => a.id.localeCompare(b.id, 'ja', { numeric: true }));
 ---
-<Base title="オリジナル曲" description="ノリノリの踊れるEDMが好きで、自分で「気持ちがいいな」「この音いいな」っていうのを集めて、作ってみた。">
+<Base crumbs={[OTHER, { label: 'オリジナル曲' }]} title="オリジナル曲" description="ノリノリの踊れるEDMが好きで、自分で「気持ちがいいな」「この音いいな」っていうのを集めて、作ってみた。">
   <main class="narrow" style="padding-top:48px;padding-bottom:88px">
-    <Crumbs items={[{ label: 'ほかの部屋', href: '/#other-rooms' }, { label: 'オリジナル曲' }]} />
     <h1 class="hand" style="margin:0 0 8px;font-size:32px">オリジナル曲</h1>
     <p style="margin:0 0 4px;font-size:14px;color:var(--sub)">iPadのGarageBand（ガレージバンド）で作った曲。</p>
     <p style="margin:0 0 32px;font-size:12px;color:var(--mute)">2026年12月22日 掲載</p>

@@ -1,12 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dateKey, dateLabel, gohanHref } from '../../lib';
+import { dateKey, dateLabel, gohanHref, GOHAN } from '../../lib';
 const scenes = (await getCollection('scenes', (s) => s.data.stock.length > 0)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
-<Base title="保存食のアイディア｜ごはん帖">
+<Base crumbs={[...GOHAN, { label: '保存食のアイディア' }]} title="保存食のアイディア｜ごはん帖">
   <main class="wrap narrow" style="padding-top:48px;padding-bottom:88px">
-    <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
     <h1 class="hand" style="margin:0 0 8px;font-size:30px">保存食のアイディア</h1>
     <p style="color:var(--sub);margin:0 0 32px">冷凍・冷蔵の作り置きで、未来の自分をラクにする。それぞれの話からひろってきた、私の言葉のままの一言です。</p>
     <ul class="kufu-list">

@@ -71,3 +71,20 @@ export function excerpt(md: string | undefined, n = 80): string {
   const s = plainText((md ?? '').replace(/^\s*(?:[-*+]|\d+\.)\s+/gm, ''));
   return s.length > n ? `${s.slice(0, n)}…` : s;
 }
+
+// パンくず（いまどこにいるか）の部品。最初の「めぐみ博物館」は自動で付く
+export type Crumb = { label: string; href?: string };
+export const OTHER: Crumb = { label: 'ほかの部屋', href: '/#other-rooms' };
+export const GOHAN: Crumb[] = [OTHER, { label: 'ごはん帖', href: '/gohan/' }];
+export const KOTOBA: Crumb[] = [OTHER, { label: 'ことば・エッセイ', href: '/kotoba/' }];
+export const KININARU: Crumb[] = [OTHER, { label: '最近気になる', href: '/kininaru/' }];
+export const KOKORO: Crumb[] = [OTHER, { label: '心のヨガ', href: '/kokoro/' }];
+// 展示・お話の道すじ：種類で決まるものはその部屋、ほかはいちばん最初のタグのアルバム（料理はごはん帖）
+export function trail(tags: string[], kind?: string): Crumb[] {
+  if (kind === 'エッセイ') return KOTOBA;
+  if (kind === '道具') return GOHAN;
+  if (kind === 'お話') return KOKORO;
+  const tag = tags.find((t) => ALBUM_TAGS.includes(t));
+  if (tag === '料理') return GOHAN;
+  return tag ? [{ label: tag, href: `/album/${tag}/` }] : [];
+}

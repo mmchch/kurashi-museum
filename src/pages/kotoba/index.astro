@@ -2,13 +2,13 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import KokoroYogaCard from '../../components/KokoroYogaCard.astro';
-import { dateKey, dateLabel } from '../../lib';
+import { dateKey, dateLabel, KOTOBA } from '../../lib';
 const sceneIds = new Set((await getCollection('scenes')).map((s) => s.id));
 const kotoba = (await getCollection('cards', (c) => c.data.kind === 'ことば')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 const essays = (await getCollection('cards', (c) => c.data.kind === 'エッセイ' && c.data.page)).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 const link = (id: string) => (sceneIds.has(id) ? `/museum/${id}/` : `/stories/${id}/`);
 ---
-<Base title="ことば・エッセイ">
+<Base crumbs={KOTOBA} title="ことば・エッセイ">
   <main>
     <div class="wrap" style="padding-top:48px">
       <h1 class="hand" style="margin:0 0 8px;font-size:32px">ことば・エッセイ</h1>

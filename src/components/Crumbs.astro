@@ -1,10 +1,11 @@
 ---
 // パンくず（いまどこにいるか）：めぐみ博物館 › ほかの部屋 › オリジナル曲
 // items の最後が今のページ（リンクなし）
-interface Item { label: string; href?: string; }
-interface Props { items: Item[]; }
+// 使い方：Base の crumbs に渡すだけ（<Base crumbs={[...]}>）
+import type { Crumb } from '../lib';
+interface Props { items: Crumb[]; }
 const { items } = Astro.props;
-const all: Item[] = [{ label: 'めぐみ博物館', href: '/' }, ...items];
+const all: Crumb[] = [{ label: 'めぐみ博物館', href: '/' }, ...items];
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -14,7 +15,7 @@ const ld = {
   })),
 };
 ---
-<nav class="crumbs" aria-label="いまいる場所">
+<nav class="wrap crumbs" data-pagefind-ignore="all" aria-label="いまいる場所">
   <ol>
     {all.map((it, i) => (
       <li>
@@ -25,7 +26,7 @@ const ld = {
 </nav>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 <style>
-  .crumbs{margin:0 0 28px}
+  .crumbs{padding-top:16px}
   .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;row-gap:4px;font-size:13px;line-height:1.7;color:var(--mute)}
   .crumbs li{display:inline-flex;align-items:baseline;min-width:0}
   .crumbs li + li::before{content:'›';margin:0 10px;font-size:15px;color:#C9BCAA}
