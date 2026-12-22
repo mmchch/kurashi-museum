@@ -1,0 +1,29 @@
+---
+// オリジナル曲の部屋：kind: 曲 のカード（song-01, song-02 …）を足すだけで、作った順に並ぶ
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import YouTube from '../../components/YouTube.astro';
+import { dateLabel } from '../../lib';
+const songs = (await getCollection('cards', (c) => c.data.kind === '曲')).sort((a, b) => a.id.localeCompare(b.id, 'ja', { numeric: true }));
+---
+<Base title="オリジナル曲" description="ノリノリの踊れるEDMが好きで、自分で「気持ちがいいな」「この音いいな」っていうのを集めて、作ってみた。">
+  <main class="narrow" style="padding-top:48px;padding-bottom:88px">
+    <h1 class="hand" style="margin:0 0 8px;font-size:32px">オリジナル曲</h1>
+    <p style="margin:0 0 4px;font-size:14px;color:var(--sub)">iPadのGarageBand（ガレージバンド）で作った曲。</p>
+    <p style="margin:0 0 32px;font-size:12px;color:var(--mute)">2026年12月22日 掲載</p>
+    <div class="prose">
+      <p>ノリノリの踊れるEDMが好きで、なかなか自分がノレる曲をダンスイベントでかけてもらえなくて。</p>
+      <p>なので、自分で「気持ちがいいな」「この音いいな」っていうのを集めて、作ってみた。</p>
+      <p class="kata">夜作ることが多いので、<br />作った後はノリノリすぎて<br />目が冴えて眠れなくなってた。</p>
+    </div>
+    {songs.map((s) => (
+      <section id={s.id} style="margin:0 0 56px">
+        <YouTube id={s.data.youtube!} title={`オリジナル曲「${s.data.title}」`} />
+        <h2 class="hand" style="margin:14px 0 0;font-size:22px">{s.data.title}</h2>
+        {s.data.date && <p style="margin:0;font-size:13px;color:var(--mute)">{dateLabel(s.data.date)}</p>}
+        {s.data.hitokoto.map((l) => <p style="margin:8px 0 0">{l}</p>)}
+      </section>
+    ))}
+    <p style="margin:0;font-size:14px"><a href="/#museum">← 博物館の入り口へ</a></p>
+  </main>
+</Base>
