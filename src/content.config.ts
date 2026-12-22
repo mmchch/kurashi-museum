@@ -61,6 +61,7 @@ const cards = defineCollection({
     related: z.array(z.string()).default([]),    // つながりのあるカード
     links: z.array(z.object({ label: z.string(), href: z.string() })).default([]), // 写真の中のひとことの下に出す、よそのページへのリンク（心のヨガサイトなど）
     youtube: z.string().optional(),              // 曲（kind: 曲）のYouTubeの動画ID。オリジナル曲の部屋（/music/）に埋め込む
+    audio: z.string().optional(),                // 曲の音声ファイル（MP3・M4A）。YouTubeにない曲用。public/music/ に置き、/music/ファイル名 と書く（1つ25MBまで）
     posted: z.string().optional(),               // この記事を書いた（載せた）日
     note: z.string().optional(),                 // 最近気になることノート：何があった日か（短い説明）
     refs: z.array(z.object({ label: z.string(), href: z.string().optional(), by: z.string().optional() })).default([]), // 見た動画・すすめてもらった本など
