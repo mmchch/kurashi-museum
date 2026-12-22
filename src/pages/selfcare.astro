@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { dateLabel } from '../lib';
+import { dateLabel, OTHER } from '../lib';
 // 自分を励ますセルフケアのことば
 // 1行足すだけで増やせる。scene は言葉が生まれた日の展示（src/content/scenes のファイル名）
 const WORDS: { date: string; scene: string; lines: string[] }[] = [
@@ -29,7 +29,7 @@ const WORDS: { date: string; scene: string; lines: string[] }[] = [
 ];
 const scenes = new Map((await getCollection('scenes')).map((s) => [s.id, s]));
 ---
-<Base title="自分を励ます言葉">
+<Base crumbs={[OTHER, { label: '自分を励ます言葉' }]} title="自分を励ます言葉">
   <main>
     <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
       <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">自分を励ます言葉</h1>

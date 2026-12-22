@@ -1,4 +1,5 @@
 ---
+import { GOHAN } from '../../lib';
 import Base from '../../layouts/Base.astro';
 import days from '../../data/kondate-2008.json';
 // 2008〜2009年に Excel でつけていた毎日の献立メモ（本人の言葉のまま）。写真はないので文字だけ
@@ -11,9 +12,8 @@ const md = (d: string) => `${Number(d.slice(5, 7))}月${Number(d.slice(8))}日`;
 const cajun = '<div class="extra-photos" id="cajun-usa">  <figure><img src="/images/cajun-usa-1.jpg" alt="白い器のスープ。ザリガニとエビ、ピーマン、ごはん、パセリ" loading="lazy" /><figcaption>アメリカで私が撮ったケイジャン料理。ザリガニなんだよね。</figcaption></figure>  <figure><img src="/images/cajun-usa-2.jpg" alt="スパイスをまぶして焼いた魚とごはんに、ザリガニのオレンジ色のソース" loading="lazy" /></figure></div>';
 const links = days.flatMap((d) => (d.links ?? []).map((l) => ({ ...l, d: d.d })));
 ---
-<Base title="2008〜2009年の献立帖｜ごはん帖" description="2008年10月から2009年7月まで、Excelにつけていた毎日の献立メモ。ほとんど菜食の、あの頃のごはん。">
+<Base crumbs={[...GOHAN, { label: '2008〜2009年の献立帖' }]} title="2008〜2009年の献立帖｜ごはん帖" description="2008年10月から2009年7月まで、Excelにつけていた毎日の献立メモ。ほとんど菜食の、あの頃のごはん。">
   <main class="wrap narrow" style="padding-top:48px;padding-bottom:88px">
-    <p style="margin:0 0 8px;font-size:14px"><a href="/gohan/">← ごはん帖</a></p>
     <h1 class="hand" style="margin:0 0 8px;font-size:30px">2008〜2009年の献立帖</h1>
     <p style="color:var(--sub);margin:0 0 8px">2008年10月から2009年7月まで、Excelにつけていた毎日の献立メモ。写真はないけど、ほとんど菜食の、あの頃のごはんがわかる。メモのままの言葉で。</p>
     <p style="color:var(--sub);margin:0 0 28px;font-size:13px">★は、小学生低学年以下の子どもに人気だったもの。</p>

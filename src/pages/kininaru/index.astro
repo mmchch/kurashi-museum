@@ -1,13 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dateKey, dateLabel, plainText } from '../../lib';
+import { dateKey, dateLabel, plainText, KININARU } from '../../lib';
 import { KININARU_WORDS } from '../../kininaru';
 // 最近気になることノート（一覧）：表題と出だしの数行だけ。押すと /kininaru/<id>/ で全文
 // kind: ノート のカードを新しい順に並べる。カードを1つ足すだけで増える
 const notes = (await getCollection('cards', (c) => c.data.kind === 'ノート')).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date));
 ---
-<Base title="最近気になる">
+<Base crumbs={KININARU} title="最近気になる">
   <main>
     <div class="narrow" style="padding-top:56px;padding-bottom:40px;text-align:center">
       <h1 class="hand" style="margin:0 0 32px;font-size:30px;line-height:1.6">最近気になる</h1>

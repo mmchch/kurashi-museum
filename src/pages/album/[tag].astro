@@ -13,7 +13,7 @@ const sanki = tag === 'サンキ'
   ? (await getCollection('cards', (c) => c.data.tags.includes('サンキ'))).sort((a, b) => dateKey(b.data.date) - dateKey(a.data.date))
   : [];
 ---
-<Base title={tag === 'サンキ' ? 'サンキで見つけたモノ' : `アルバム：${tag}`}>
+<Base crumbs={[{ label: 'アルバム', href: '/album/' }, { label: tag! }]} title={tag === 'サンキ' ? 'サンキで見つけたモノ' : `アルバム：${tag}`}>
   <main class="wrap" style="padding-top:48px;padding-bottom:88px" data-pagefind-ignore="all">
     <h1 class="hand" style="margin:0 0 24px;font-size:32px">アルバム</h1>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px">
