@@ -30,7 +30,7 @@ spots:
     <div>
       <p class="iw-h"><b>into</b> のイメージ</p>
       <p class="iw-core">中に入っていく。</p>
-      <p>中に入って、別のものに変わるときにも使います。</p>
+      <p>jump into the water（水の中へ飛びこむ）のように、外から中へ入る動きです。中に入って、別のものに変わるときにも使います。</p>
       <p class="iw-here">leftovers into a doria は、残り物がドリアに変わる into。</p>
     </div>
   </div>
