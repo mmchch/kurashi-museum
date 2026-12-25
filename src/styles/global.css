@@ -61,7 +61,7 @@ html{scroll-padding-top:80px}
 .tip .tip-sub{color:var(--sub)}
 /* 英単語のイメージ（English TIP の中の図解） */
 .iw{display:flex;gap:18px;align-items:center;margin-top:14px;padding-top:14px;border-top:1px dashed #D9CDBE}
-.iw img{flex:none;width:150px;height:auto;background:#FFFDF8;border-radius:6px}
+.iw img{flex:none;margin:0 !important;width:150px;height:auto;background:#FFFDF8;border-radius:6px}
 .iw .iw-h{margin:0;font-size:12px;color:var(--accent)} .iw .iw-h b{font-size:18px}
 .iw .iw-core{font-weight:700;color:var(--ink)}
 .iw p{word-break:auto-phrase;text-wrap:pretty}
