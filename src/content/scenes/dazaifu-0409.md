@@ -19,4 +19,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>fresh green leaves</b> ＝ 新緑。</p>
   <p class="tip-sub"><b>The air finally cleared up.</b> ＝ やっと空気が澄んだ。<b>chilly</b> ＝ 肌寒い。</p>
+  <div class="iw">
+    <img src="/images/words/up.svg" alt="矢印が、入れもののいちばん上まで上がっていく図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>up</b> のイメージ</p>
+      <p class="iw-core">上へ。そして、いっぱいまで。</p>
+      <p>コップの水が上まで来ると「いっぱい」。だから「すっかり・すっきり」の気持ちも出せます。</p>
+      <p class="iw-here">clear up は、くもりがなくなって「すっきり」澄みきる up。</p>
+    </div>
+  </div>
 </aside>

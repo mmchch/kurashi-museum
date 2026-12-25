@@ -21,4 +21,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>easy hiking trail</b> ＝ お気軽登山コース。<b>summit</b> ＝ 山頂。</p>
   <p class="tip-sub"><b>My hair got all messed up in the wind.</b> ＝ 風に髪も乱れまくった。</p>
+  <div class="iw">
+    <img src="/images/words/up.svg" alt="矢印が、入れもののいちばん上まで上がっていく図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>up</b> のイメージ</p>
+      <p class="iw-core">上へ。そして、いっぱいまで。</p>
+      <p>コップの水が上まで来ると「いっぱい」。だから「すっかり・すっきり」の気持ちも出せます。</p>
+      <p class="iw-here">mess up は「すっかり」ぐちゃぐちゃにする up。</p>
+    </div>
+  </div>
 </aside>

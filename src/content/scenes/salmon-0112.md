@@ -25,4 +25,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p>シャケ・鮭は英語で <b>salmon</b>（サーモン）。l は読まないので「サモン」に近い発音。</p>
   <p class="tip-sub"><b>leftovers</b> ＝ 残り物。例：I remade last night’s leftovers into a doria.</p>
+  <div class="iw">
+    <img src="/images/words/into.svg" alt="丸が箱の中に入って、四角に変わる図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>into</b> のイメージ</p>
+      <p class="iw-core">中に入っていく。</p>
+      <p>中に入って、別のものに変わるときにも使います。</p>
+      <p class="iw-here">leftovers into a doria は、残り物がドリアに変わる into。</p>
+    </div>
+  </div>
 </aside>

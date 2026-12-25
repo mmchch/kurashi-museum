@@ -20,4 +20,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>pot-au-feu</b>（ポトフ）はフランス語で「火にかけた鍋」。</p>
   <p class="tip-sub"><b>pull-apart rolls</b> ＝ ちぎりパン。</p>
+  <div class="iw">
+    <img src="/images/words/apart.svg" alt="ひとつだった丸が、左右に離れていく図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>apart</b> のイメージ</p>
+      <p class="iw-core">くっついていたものが、離れ離れになる。</p>
+      <p>ひとつだったものが、左右に分かれていく感じです。</p>
+      <p class="iw-here">pull-apart rolls は、引っぱると離れ離れになるパン。</p>
+    </div>
+  </div>
 </aside>

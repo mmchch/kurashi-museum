@@ -32,3 +32,7 @@ Megの個人サイト（暮らしの博物館）。Astro で作り、Cloudflare 
 - Compute → Workers & Pages → 作成 → リポジトリをインポート → kurashi-museum
 - ビルドコマンド：`npm run build`
 - デプロイコマンド：`npx wrangler deploy`（設定は `wrangler.jsonc`）
+
+## 英単語のイメージ（図解）
+- English TIP の中に `<div class="iw">…</div>` で書く（例：`src/content/scenes/marmalade-1116.md`）。図は `public/images/words/<単語>.svg`
+- 図と説明の元は心のヨガサイト（kokoro-yoga）の `src/data/words.json`。新しい単語はそちらに足して、図をここへコピーする

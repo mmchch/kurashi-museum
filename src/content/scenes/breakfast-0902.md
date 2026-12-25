@@ -35,4 +35,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>sunny-side up</b> ＝ 目玉焼き（片面焼き）。</p>
   <p class="tip-sub"><b>nectarine jam</b> ＝ ネクタリンのジャム。<b>The possibilities are endless!</b> ＝ 可能性は無限大！</p>
+  <div class="iw">
+    <img src="/images/words/up.svg" alt="矢印が、入れもののいちばん上まで上がっていく図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>up</b> のイメージ</p>
+      <p class="iw-core">上へ。そして、いっぱいまで。</p>
+      <p>コップの水が上まで来ると「いっぱい」。だから「すっかり・すっきり」の気持ちも出せます。</p>
+      <p class="iw-here">sunny-side up は、おひさま（黄身）の面を「上へ」向けた up。</p>
+    </div>
+  </div>
 </aside>
