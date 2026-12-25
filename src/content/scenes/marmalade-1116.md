@@ -61,4 +61,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>marmalade</b>（マーマレイド）＝ 皮ごと使った柑橘のジャム。英語では、柑橘以外のジャムは marmalade と呼ばず <b>jam</b>。</p>
   <p class="tip-sub">例：I love marmalade on toast.（トーストにマーマレードを塗って食べるのが大好き）</p>
+  <div class="iw">
+    <img src="/images/words/on.svg" alt="箱の上と横と下に、玉がぴったりくっついている図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>on</b> のイメージ</p>
+      <p class="iw-core">ぴったりくっついている。</p>
+      <p>上にのっているときだけでなく、横でも下でも、くっついていれば on です。</p>
+      <p class="iw-here">marmalade on toast は、トーストの面にマーマレードがぴったりくっついている on。</p>
+    </div>
+  </div>
 </aside>

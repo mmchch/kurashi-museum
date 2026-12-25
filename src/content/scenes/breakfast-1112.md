@@ -28,4 +28,13 @@ spots:
   <p class="tip-head">English TIP</p>
   <p><b>sunlight filtering through the trees</b> ＝ 木漏れ日。</p>
   <p class="tip-sub"><b>village shrine forest</b> ＝ 鎮守の森。<b>unripe</b> ＝ まだ熟していない（硬いキウイ）。</p>
+  <div class="iw">
+    <img src="/images/words/through.svg" alt="矢印が筒の中を通って、向こう側へ抜ける図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>through</b> のイメージ</p>
+      <p class="iw-core">中を通って、向こう側へ抜ける。</p>
+      <p>トンネルに入って、反対側から出てくる感じです。</p>
+      <p class="iw-here">木漏れ日は、光が木々のあいだを通って、こちら側へ抜けてくる through。</p>
+    </div>
+  </div>
 </aside>

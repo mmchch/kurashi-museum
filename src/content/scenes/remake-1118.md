@@ -30,4 +30,13 @@ spots:
   <p><b>upcycle</b>（アップサイクル）＝ いらなくなった物に手を加えて、もっと良い物に生まれ変わらせること。例：I upcycled an old shirt into a mini skirt.（古いシャツをミニスカートにした）</p>
   <p class="tip-sub">「リメイク」は和製英語に近い使い方。服なら英語では <b>refashion</b> や <b>upcycle</b> がよく使われる。</p>
   <p class="tip-sub">「ハイネック」は英語では <b>mock neck</b> や <b>turtleneck</b>。「レギンス」は <b>leggings</b>（いつも複数形）。「フリル」は <b>ruffle</b>。「ミシン」は <b>sewing machine</b> の machine から。</p>
+  <div class="iw">
+    <img src="/images/words/into.svg" alt="丸が箱の中に入って、四角に変わる図" width="200" height="130" loading="lazy" />
+    <div>
+      <p class="iw-h"><b>into</b> のイメージ</p>
+      <p class="iw-core">中に入っていく。</p>
+      <p>中に入って、別のものに変わるときにも使います。</p>
+      <p class="iw-here">an old shirt into a mini skirt は、古いシャツがミニスカートに変わる into。</p>
+    </div>
+  </div>
 </aside>
